@@ -1,0 +1,83 @@
+body .art{grid-template-columns:100%;grid-template-rows:100%}
+.emb-head{margin-bottom:20px}
+.detail .picture{display:flex;align-items:center;justify-content:center;gap:4px}
+.detail .image-count{text-align:center;color:var(--secondary);padding-top:8px;font-size:.85rem}
+.detailHeading{margin:24px 0 14px;letter-spacing:-.03em;font-size:1.55rem;line-height:1.18}
+.meaning{font-size:1.03rem;line-height:1.47}
+.detail .context{margin-top:12px}
+.example{background:var(--surface);padding:16px;border-radius:20px}
+.example summary{font-weight:620;letter-spacing:-.015em}
+.example p{margin:10px 0 0;font-size:.96rem}
+.detail .source{display:flex;width:fit-content;margin:22px auto 0;gap:6px;align-items:center;font-size:.9rem;min-height:44px}
+.related{--inset:72px}
+.related .art{width:46px;height:46px}
+.related .line{min-height:66px}
+.comparison .topbar{margin-bottom:30px}
+.comparison h1{font-size:1.85rem;padding:0 3px}
+.comparison .hint{margin:8px 3px 0;font-size:1rem}
+.pair-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:var(--corner);background:var(--surface);margin-top:30px;padding:18px 0 22px}
+.pair-card button{display:flex;align-items:center;flex-direction:column;justify-content:flex-start;gap:5px;padding:0 14px 14px;overflow-wrap:anywhere}
+.pair-card button+button{border-left:1px solid var(--line)}
+.pair-card .art{width:100%;max-width:178px;aspect-ratio:1;height:auto;border-radius:20px;margin-bottom:12px}
+.pair-card .art img{width:92%;height:92%}
+.pair-card strong{font-size:.96rem;line-height:1.2}
+.comparison .contrast{display:flex;align-items:center;gap:20px;padding:14px 8px;line-height:1.4}
+.comparison .contrast+.contrast{border-top:1px solid var(--line)}
+.contrast>svg,.contrast>b{color:var(--tint)}
+.contrast div b{font-size:.89rem;color:var(--secondary)}
+.compare-actions{margin-top:clamp(20px,7vh,65px);text-align:center}
+.compare-actions .textbtn{margin-top:9px}
+.quiz .topbar{margin:0 0 20px}
+.steps{display:flex;gap:6px;margin:0 4px 38px}
+.steps i{flex:1;background:var(--line);border-radius:12px;height:5px}
+.steps .filled{background:var(--tint)}
+.quiz h1{font-size:1.45rem;text-align:center;letter-spacing:-.035em;margin:0 6px 26px;line-height:1.18}
+.quiz-signs{display:flex;align-items:center;justify-content:center;margin:0 0 26px}
+.quiz-signs.combo{flex-direction:column;gap:4px}
+.combo .art.large{width:135px;border-radius:16px}
+.combo .art.large+.art.large{width:135px;aspect-ratio:2}
+.scenario{font-size:1.055rem;margin:0 4px 20px;text-align:center;line-height:1.4}
+.recall{text-align:center}
+.recall .primary{margin:14px 0}
+.recall .footnote{padding-top:20px}
+.choices{display:flex;flex-direction:column;gap:12px}
+.quiz-signs+.choices{margin-top:42px}
+.answer{display:flex;align-items:center;text-align:left;background:var(--surface);border:2px solid transparent;gap:14px;min-height:65px;border-radius:18px;padding:14px 16px;line-height:1.3}
+.answer svg{width:24px;height:24px;stroke:var(--secondary);stroke-width:1.6}
+.answer:disabled{opacity:1}
+.answer>.art{width:78px;height:76px}
+.answer.right,.ok,.success h2{color:var(--positive)}
+.answer.wrong,.err,.miss h2{color:var(--negative)}
+.answer.right,.answer.wrong{border-color:currentColor;font-weight:595}
+.answer.right svg,.answer.wrong svg{stroke:currentColor}
+.notsure{margin:2px auto}
+.feedback{background:var(--surface);border-radius:20px;padding:18px;display:grid;gap:9px;text-align:left}
+.feedback h2{display:flex;align-items:center;gap:10px;font-size:1.16rem;margin:0}
+.after{display:grid;gap:14px;scroll-margin-bottom:24px}
+.results h1,.results .lead{margin:0 0 8px}
+.results .hint{margin:10px 0}
+.results .review{padding:10px 16px}
+.review .feedback,.history-detail .feedback{background:var(--canvas);padding:12px}
+.history-detail{border-radius:20px;padding:14px;background:var(--surface)}
+.progress .status{color:var(--secondary);display:flex;align-items:center;gap:6px;font-size:.9rem;margin:0 4px 10px}
+.progress .status svg:last-child{margin-left:2px}
+.summary{padding:6px 16px}
+.summary-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0 16px}
+.summary-top span{font-size:1rem;color:var(--secondary);font-weight:570}
+.summary-top strong{font-size:2.35rem;display:block;font-weight:690;letter-spacing:-.05em}
+.ring{display:grid;place-items:center;position:relative;width:82px;height:82px;color:var(--tint);flex-shrink:0}
+.ring>svg:first-child{position:absolute;inset:0;transform:rotate(-90deg);fill:none;stroke-width:6.5;stroke:var(--search)}
+.ring circle+circle{stroke:var(--blue);stroke-linecap:round}
+.ring>svg.lucide{width:32px;height:32px}
+.metric{display:flex;align-items:center;gap:14px;justify-content:space-between;min-height:48px;padding:10px 0;font-size:.93rem}
+.metric+.metric,.summary-top+.metric{border-top:1px solid var(--line)}
+.metric>span:nth-child(2){color:var(--secondary);text-align:right}
+.metric>b{white-space:nowrap}
+.colored{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--selected)}
+.repeat{--inset:71px}
+.progress .hint{margin:14px 2px}
+.progress>.textbtn,.results>.textbtn{width:100%;margin-top:8px}
+@media (max-height:730px){.quiz .steps{margin-bottom:22px}.quiz-signs .art.large{max-width:162px}.quiz .quiz-signs{margin-bottom:18px}.quiz h1{margin-bottom:18px}.quiz-signs+.choices{margin-top:24px}}
+
+/* Scripted focus identifies the new step. Visible rings remain on controls. */
+.quiz [tabindex="-1"]:focus{outline:none}

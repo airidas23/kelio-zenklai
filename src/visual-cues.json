@@ -1,0 +1,1386 @@
+{
+ "/signs/101.webp": [
+  "Trikampis raudonu kraštu. Užtvara su vertikaliais strypais.",
+  "Red-bordered triangle. A gate with vertical bars."
+ ],
+ "/signs/102.webp": [
+  "Trikampis raudonu kraštu. Garuojantis lokomotyvas.",
+  "Red-bordered triangle. Steam locomotive."
+ ],
+ "/signs/103.webp": [
+  "Trikampis raudonu kraštu. Virš vandens pakilusi tilto dalis.",
+  "Red-bordered triangle. A raised bridge span over water."
+ ],
+ "/signs/104.webp": [
+  "Trikampis raudonu kraštu. Automobilis ties kraštu virš vandens.",
+  "Red-bordered triangle. A car tipping over an edge above water."
+ ],
+ "/signs/105.webp": [
+  "Trikampis raudonu kraštu. Du bėgantys vaikai.",
+  "Red-bordered triangle. Two running children."
+ ],
+ "/signs/106.webp": [
+  "Trikampis raudonu kraštu. Žmogus su kastuvu.",
+  "Red-bordered triangle. A person with a shovel."
+ ],
+ "/signs/107.webp": [
+  "Trikampis raudonu kraštu. Juoda X raidė.",
+  "Red-bordered triangle. A black X."
+ ],
+ "/signs/108.webp": [
+  "Trikampis raudonu kraštu. Stora vertikali linija ir plona skersinė.",
+  "Red-bordered triangle. Thick vertical line crossed by a thin line."
+ ],
+ "/signs/108-2.webp": [
+  "Trikampis raudonu kraštu. Stora rodyklė aukštyn ir plona skersinė linija.",
+  "Red-bordered triangle. Thick upward arrow crossed by a thin line."
+ ],
+ "/signs/109.webp": [
+  "Trikampis raudonu kraštu. Iš dešinės prie storos vertikalios linijos jungiasi plona.",
+  "Red-bordered triangle. Thin line joins a thick vertical line from the right."
+ ],
+ "/signs/109-2.webp": [
+  "Trikampis raudonu kraštu. Prie rodyklės aukštyn iš dešinės jungiasi plona linija.",
+  "Red-bordered triangle. Thin line joins an upward arrow from the right."
+ ],
+ "/signs/110.webp": [
+  "Trikampis raudonu kraštu. Iš kairės prie storos vertikalios linijos jungiasi plona.",
+  "Red-bordered triangle. Thin line joins a thick vertical line from the left."
+ ],
+ "/signs/110-2.webp": [
+  "Trikampis raudonu kraštu. Prie rodyklės aukštyn iš kairės jungiasi plona linija.",
+  "Red-bordered triangle. Thin line joins an upward arrow from the left."
+ ],
+ "/signs/111.webp": [
+  "Trikampis raudonu kraštu. Trys rodyklės ratu prieš laikrodžio rodyklę.",
+  "Red-bordered triangle. Three arrows in an anticlockwise circle."
+ ],
+ "/signs/112.webp": [
+  "Trikampis raudonu kraštu. Viršuje raudonas, viduryje geltonas ir apačioje žalias skritulys.",
+  "Red-bordered triangle. Red, yellow and green discs from top to bottom."
+ ],
+ "/signs/113.webp": [
+  "Trikampis raudonu kraštu. Juoda linija kyla ir sukasi į dešinę.",
+  "Red-bordered triangle. Black line bends right as it rises."
+ ],
+ "/signs/113-2.webp": [
+  "Trikampis raudonu kraštu. Rodyklė kyla ir sukasi į dešinę.",
+  "Red-bordered triangle. An upward arrow bending right."
+ ],
+ "/signs/114.webp": [
+  "Trikampis raudonu kraštu. Juoda linija kyla ir sukasi į kairę.",
+  "Red-bordered triangle. Black line bends left as it rises."
+ ],
+ "/signs/114-2.webp": [
+  "Trikampis raudonu kraštu. Rodyklė kyla ir sukasi į kairę.",
+  "Red-bordered triangle. An upward arrow bending left."
+ ],
+ "/signs/115.webp": [
+  "Trikampis raudonu kraštu. Vingiuota linija, nuo apačios pirmas posūkis į dešinę.",
+  "Red-bordered triangle. Winding line, first bend to the right from the bottom."
+ ],
+ "/signs/115-2.webp": [
+  "Trikampis raudonu kraštu. Vingiuota rodyklė, pirmas posūkis į dešinę.",
+  "Red-bordered triangle. Winding arrow, first bend to the right."
+ ],
+ "/signs/116.webp": [
+  "Trikampis raudonu kraštu. Vingiuota linija, nuo apačios pirmas posūkis į kairę.",
+  "Red-bordered triangle. Winding line, first bend to the left from the bottom."
+ ],
+ "/signs/116-2.webp": [
+  "Trikampis raudonu kraštu. Vingiuota rodyklė, pirmas posūkis į kairę.",
+  "Red-bordered triangle. Winding arrow, first bend to the left."
+ ],
+ "/signs/117.webp": [
+  "Trikampis raudonu kraštu. Nuolydis žemyn į dešinę. 6 procentai.",
+  "Red-bordered triangle. Slope down to the right. 6 per cent."
+ ],
+ "/signs/118.webp": [
+  "Trikampis raudonu kraštu. Nuolydis aukštyn į dešinę. 6 procentai.",
+  "Red-bordered triangle. Slope up to the right. 6 per cent."
+ ],
+ "/signs/119.webp": [
+  "Trikampis raudonu kraštu. Automobilis ir dvi vingiuotos vėžės.",
+  "Red-bordered triangle. A car with two winding tyre tracks."
+ ],
+ "/signs/120.webp": [
+  "Trikampis raudonu kraštu. Du iškilimai.",
+  "Red-bordered triangle. Two humps."
+ ],
+ "/signs/121.webp": [
+  "Trikampis raudonu kraštu. Nuo rato lekia akmenukai.",
+  "Red-bordered triangle. Small stones flying from a wheel."
+ ],
+ "/signs/122.webp": [
+  "Trikampis raudonu kraštu. Automobilis vienu ratu ant žemesnio paviršiaus.",
+  "Red-bordered triangle. Car with one wheel on a lower surface."
+ ],
+ "/signs/123.webp": [
+  "Trikampis raudonu kraštu. Abi linijos viršuje artėja viena prie kitos.",
+  "Red-bordered triangle. Two lines converge towards the top."
+ ],
+ "/signs/124.webp": [
+  "Trikampis raudonu kraštu. Dešinė linija artėja prie tiesios kairės linijos.",
+  "Red-bordered triangle. Right line bends towards a straight left line."
+ ],
+ "/signs/125.webp": [
+  "Trikampis raudonu kraštu. Kairė linija artėja prie tiesios dešinės linijos.",
+  "Red-bordered triangle. Left line bends towards a straight right line."
+ ],
+ "/signs/126.webp": [
+  "Trikampis raudonu kraštu. Kairė rodyklė žemyn, dešinė aukštyn.",
+  "Red-bordered triangle. Left arrow down, right arrow up."
+ ],
+ "/signs/127.webp": [
+  "Trikampis raudonu kraštu. Einantis žmogus ant dryžių.",
+  "Red-bordered triangle. Walking person on stripes."
+ ],
+ "/signs/128.webp": [
+  "Trikampis raudonu kraštu. Einantis žmogus be dryžių.",
+  "Red-bordered triangle. Walking person without stripes."
+ ],
+ "/signs/129.webp": [
+  "Trikampis raudonu kraštu. Žmogus ant dviračio.",
+  "Red-bordered triangle. A person on a bicycle."
+ ],
+ "/signs/130.webp": [
+  "Trikampis raudonu kraštu. Karvė.",
+  "Red-bordered triangle. A cow."
+ ],
+ "/signs/131.webp": [
+  "Trikampis raudonu kraštu. Šokantis elnias.",
+  "Red-bordered triangle. A leaping deer."
+ ],
+ "/signs/132.webp": [
+  "Trikampis raudonu kraštu. Nuo šlaito rieda akmenys.",
+  "Red-bordered triangle. Rocks tumbling down a slope."
+ ],
+ "/signs/133.webp": [
+  "Trikampis raudonu kraštu. Į dešinę išsitiesusi vėjarodė.",
+  "Red-bordered triangle. A windsock extending to the right."
+ ],
+ "/signs/134.webp": [
+  "Trikampis raudonu kraštu. Lėktuvo siluetas.",
+  "Red-bordered triangle. An aircraft silhouette."
+ ],
+ "/signs/135.webp": [
+  "Trikampis raudonu kraštu. Trys automobiliai vienas paskui kitą.",
+  "Red-bordered triangle. Three cars in line."
+ ],
+ "/signs/136.webp": [
+  "Trikampis raudonu kraštu. Juodas skritulys.",
+  "Red-bordered triangle. Black disc."
+ ],
+ "/signs/137.webp": [
+  "Trikampis raudonu kraštu. Šauktukas.",
+  "Red-bordered triangle. Exclamation mark."
+ ],
+ "/signs/138.webp": [
+  "Baltas įstrižas kryžius raudonais kraštais.",
+  "A white diagonal cross with red edges."
+ ],
+ "/signs/139.webp": [
+  "Baltas įstrižas kryžius ir papildomas kampas apačioje, raudoni kraštai.",
+  "White diagonal cross with another angled bar below, edged in red."
+ ],
+ "/signs/140.webp": [
+  "Baltas fonas. Trys raudoni brūkšniai kyla į dešinę.",
+  "White background. Three red stripes rising to the right."
+ ],
+ "/signs/141.webp": [
+  "Baltas fonas. Du raudoni brūkšniai kyla į dešinę.",
+  "White background. Two red stripes rising to the right."
+ ],
+ "/signs/142.webp": [
+  "Baltas fonas. Vienas raudonas brūkšnys kyla į dešinę.",
+  "White background. One red stripe rising to the right."
+ ],
+ "/signs/143.webp": [
+  "Baltas fonas. Trys raudoni brūkšniai leidžiasi į dešinę.",
+  "White background. Three red stripes falling to the right."
+ ],
+ "/signs/144.webp": [
+  "Baltas fonas. Du raudoni brūkšniai leidžiasi į dešinę.",
+  "White background. Two red stripes falling to the right."
+ ],
+ "/signs/145.webp": [
+  "Baltas fonas. Vienas raudonas brūkšnys leidžiasi į dešinę.",
+  "White background. One red stripe falling to the right."
+ ],
+ "/signs/146.webp": [
+  "Baltas fonas. Raudonų kampų eilė smailėmis į dešinę.",
+  "White background. Row of red chevrons pointing right."
+ ],
+ "/signs/146-2.webp": [
+  "Baltas fonas. Vienas raudonas kampas smaile į dešinę.",
+  "White background. One red chevron pointing right."
+ ],
+ "/signs/147.webp": [
+  "Baltas fonas. Raudonų kampų eilė smailėmis į kairę.",
+  "White background. Row of red chevrons pointing left."
+ ],
+ "/signs/147-2.webp": [
+  "Baltas fonas. Vienas raudonas kampas smaile į kairę.",
+  "White background. One red chevron pointing left."
+ ],
+ "/signs/148.webp": [
+  "Baltas fonas. Raudoni kampai smaigaliais nuo centro į abi puses.",
+  "White background. Red chevrons pointing outwards in both directions."
+ ],
+ "/signs/149.webp": [
+  "Baltas fonas. Siauras vertikalus skydas. Raudonos juostos leidžiasi į dešinę.",
+  "White background. Tall narrow panel. Red stripes slope down to the right."
+ ],
+ "/signs/149-2.webp": [
+  "Baltas fonas. Siauras vertikalus skydas. Raudonos juostos leidžiasi į kairę.",
+  "White background. Tall narrow panel. Red stripes slope down to the left."
+ ],
+ "/signs/149-3.webp": [
+  "Baltas fonas. Siauras vertikalus skydas. Raudoni kampai smaigaliais aukštyn.",
+  "White background. Tall narrow panel. Red chevrons pointing up."
+ ],
+ "/signs/150.webp": [
+  "Trikampis raudonu kraštu. Automobilis virš skersinio iškilimo.",
+  "Red-bordered triangle. Car over a raised strip."
+ ],
+ "/signs/151.webp": [
+  "Trikampis raudonu kraštu. Vienas pailgas iškilimas.",
+  "Red-bordered triangle. One elongated hump."
+ ],
+ "/signs/152.webp": [
+  "Trikampis raudonu kraštu. Žmogus ant žirgo.",
+  "Red-bordered triangle. A person riding a horse."
+ ],
+ "/signs-2027/153-1.png": [
+  "Raudonai baltas kūgis ant plataus pagrindo.",
+  "A red and white cone on a broad base."
+ ],
+ "/signs-2027/154-1.png": [
+  "Raudonai balta užtvara su tinklu viduryje.",
+  "A red and white barrier with mesh in the middle."
+ ],
+ "/signs-2027/154-2.png": [
+  "Raudonai balta juosta ant dviejų stovų.",
+  "A red and white bar on two stands."
+ ],
+ "/signs-2027/155-1.png": [
+  "Raudonai baltas skydas su žiburiais ir mėlynu skrituliu. Balta rodyklė žemyn į kairę.",
+  "Red and white panel with lights and a blue disc. White arrow pointing down-left."
+ ],
+ "/signs/201.webp": [
+  "Geltonas rombas baltais ir juodais kraštais.",
+  "Yellow diamond with white and black edges."
+ ],
+ "/signs/202.webp": [
+  "Geltoną rombą kerta įstrižos juodos linijos.",
+  "Yellow diamond crossed by diagonal black lines."
+ ],
+ "/signs/203.webp": [
+  "Baltas trikampis raudonu kraštu, smaigalys žemyn.",
+  "White triangle with a red border, point downwards."
+ ],
+ "/signs/204.webp": [
+  "Raudonas aštuonkampis su baltu užrašu STOP.",
+  "Red octagon with the word STOP in white."
+ ],
+ "/signs/205.webp": [
+  "Apskritimas raudonu kraštu. Juoda rodyklė žemyn ir mažesnė raudona aukštyn.",
+  "Red-bordered circle. Black arrow down and a smaller red arrow up."
+ ],
+ "/signs/206.webp": [
+  "Mėlynas stačiakampis. Raudona rodyklė žemyn ir didesnė balta aukštyn.",
+  "Blue rectangle. Red arrow down and a larger white arrow up."
+ ],
+ "/signs/301.webp": [
+  "Raudonas skritulys su balta horizontalia juosta.",
+  "Red disc with a horizontal white bar."
+ ],
+ "/signs/302.webp": [
+  "Apskritimas raudonu kraštu. Baltas tuščias vidurys.",
+  "Red-bordered circle. Plain white centre."
+ ],
+ "/signs/303.webp": [
+  "Apskritimas raudonu kraštu. Automobilis iš priekio.",
+  "Red-bordered circle. Car seen from the front."
+ ],
+ "/signs/304.webp": [
+  "Apskritimas raudonu kraštu. Sunkvežimis su kėbulu iš šono.",
+  "Red-bordered circle. Side view of a lorry with a box body."
+ ],
+ "/signs/305.webp": [
+  "Apskritimas raudonu kraštu. Žmogus ant motociklo.",
+  "Red-bordered circle. Rider on a motorcycle."
+ ],
+ "/signs/306.webp": [
+  "Apskritimas raudonu kraštu. Traktorius.",
+  "Red-bordered circle. Tractor."
+ ],
+ "/signs/307.webp": [
+  "Apskritimas raudonu kraštu. Sunkvežimis su priekaba.",
+  "Red-bordered circle. Lorry with trailer."
+ ],
+ "/signs/308.webp": [
+  "Apskritimas raudonu kraštu. Arklys su vežimu.",
+  "Red-bordered circle. Horse and cart."
+ ],
+ "/signs/309.webp": [
+  "Apskritimas raudonu kraštu. Dviratis be žmogaus.",
+  "Red-bordered circle. Bicycle without a rider."
+ ],
+ "/signs/310.webp": [
+  "Apskritimas raudonu kraštu. Einantis žmogus.",
+  "Red-bordered circle. A walking person."
+ ],
+ "/signs/311.webp": [
+  "Apskritimas raudonu kraštu. Oranžinė plokštė virš ašies su ratais.",
+  "Red-bordered circle. Orange panel above an axle and wheels."
+ ],
+ "/signs/312.webp": [
+  "Apskritimas raudonu kraštu. Virš linijos automobilis, po ja motociklininkas.",
+  "Red-bordered circle. Car above a line, motorcyclist below it."
+ ],
+ "/signs/313.webp": [
+  "Apskritimas raudonu kraštu. Trijose dalyse vežimas, traktorius ir motociklininkas.",
+  "Red-bordered circle. Horse and cart, tractor and motorcyclist in three sectors."
+ ],
+ "/signs/314.webp": [
+  "Apskritimas raudonu kraštu. Užrašas 20 t.",
+  "Red-bordered circle. The marking 20 t."
+ ],
+ "/signs/315.webp": [
+  "Apskritimas raudonu kraštu. 5 t virš vienos ašies su dviem ratais.",
+  "Red-bordered circle. 5 t above a single axle with two wheels."
+ ],
+ "/signs/316.webp": [
+  "Apskritimas raudonu kraštu. 5,4 m tarp dviejų iš viršaus ir apačios nukreiptų smaigalių.",
+  "Red-bordered circle. 5.4 m between points facing inwards from above and below."
+ ],
+ "/signs/317.webp": [
+  "Apskritimas raudonu kraštu. 4,5 m tarp smaigalių iš kairės ir dešinės.",
+  "Red-bordered circle. 4.5 m between points facing inwards from left and right."
+ ],
+ "/signs/318.webp": [
+  "Apskritimas raudonu kraštu. Sunkvežimis, po juo 10 m tarp smaigalių iš šonų.",
+  "Red-bordered circle. Lorry above 10 m between points facing in from the sides."
+ ],
+ "/signs/319.webp": [
+  "Apskritimas raudonu kraštu. Du automobiliai, tarp jų 70 m.",
+  "Red-bordered circle. Two cars with 70 m between them."
+ ],
+ "/signs/320.webp": [
+  "Apskritimas raudonu kraštu. Užrašai „Muitinė“ ir „Таможня“, tarp jų brūkšnys.",
+  "Red-bordered circle. The words Muitinė and Таможня separated by a bar."
+ ],
+ "/signs/320-2.webp": [
+  "Apskritimas raudonu kraštu. Užrašai „Muitinė“ ir „Мытня“, tarp jų brūkšnys.",
+  "Red-bordered circle. The words Muitinė and Мытня separated by a bar."
+ ],
+ "/signs/321.webp": [
+  "Apskritimas raudonu kraštu. Užrašai STOP KONTROLĖ ir STOP CONTROL.",
+  "Red-bordered circle. The words STOP KONTROLĖ and STOP CONTROL."
+ ],
+ "/signs/322.webp": [
+  "Apskritimas raudonu kraštu. Į dešinę sukanti rodyklė perbraukta raudonai.",
+  "Red-bordered circle. Right-turn arrow crossed out in red."
+ ],
+ "/signs/323.webp": [
+  "Apskritimas raudonu kraštu. Į kairę sukanti rodyklė perbraukta raudonai.",
+  "Red-bordered circle. Left-turn arrow crossed out in red."
+ ],
+ "/signs/324.webp": [
+  "Apskritimas raudonu kraštu. Atgal apsukta rodyklė perbraukta raudonai.",
+  "Red-bordered circle. U-turn arrow crossed out in red."
+ ],
+ "/signs/325.webp": [
+  "Apskritimas raudonu kraštu. Kairėje raudonas, dešinėje juodas lengvasis automobilis.",
+  "Red-bordered circle. Red car on the left and black car on the right."
+ ],
+ "/signs/326.webp": [
+  "Du pilki automobiliai už įstrižų juodų linijų.",
+  "Two grey cars crossed by diagonal black lines."
+ ],
+ "/signs/327.webp": [
+  "Apskritimas raudonu kraštu. Kairėje raudonas sunkvežimis, dešinėje juodas lengvasis automobilis.",
+  "Red-bordered circle. Red lorry on the left and black car on the right."
+ ],
+ "/signs/328.webp": [
+  "Pilkas sunkvežimis ir lengvasis automobilis už įstrižų juodų linijų.",
+  "Grey lorry and car crossed by diagonal black lines."
+ ],
+ "/signs/329.webp": [
+  "Apskritimas raudonu kraštu. Skaičius 70 baltame fone.",
+  "Red-bordered circle. Number 70 on white."
+ ],
+ "/signs/330.webp": [
+  "Pilkas 70 už įstrižų juodų linijų.",
+  "Grey 70 crossed by diagonal black lines."
+ ],
+ "/signs/331.webp": [
+  "Apskritimas raudonu kraštu. Trimitas perbrauktas raudonai.",
+  "Red-bordered circle. Horn crossed out in red."
+ ],
+ "/signs/332.webp": [
+  "Apskritimas raudonu kraštu. Mėlynas vidurys su raudonu įstrižu kryžiumi.",
+  "Red-bordered circle. Blue centre with a red diagonal cross."
+ ],
+ "/signs/333.webp": [
+  "Apskritimas raudonu kraštu. Mėlynas vidurys su vienu įstrižu raudonu brūkšniu.",
+  "Red-bordered circle. Blue centre with one diagonal red bar."
+ ],
+ "/signs/334.webp": [
+  "Apskritimas raudonu kraštu. Mėlyname fone vienas baltas vertikalus brūkšnys, perbrauktas raudonai.",
+  "Red-bordered circle. One white vertical stroke on blue, crossed out in red."
+ ],
+ "/signs/335.webp": [
+  "Apskritimas raudonu kraštu. Mėlyname fone du balti vertikalūs brūkšniai, perbraukti raudonai.",
+  "Red-bordered circle. Two white vertical strokes on blue, crossed out in red."
+ ],
+ "/signs/336.webp": [
+  "Baltą skritulį kerta įstrižos juodos linijos.",
+  "White circle crossed by diagonal black lines."
+ ],
+ "/signs/337.webp": [
+  "Apskritimas raudonu kraštu. Mopedo siluetas.",
+  "Red-bordered circle. Moped silhouette."
+ ],
+ "/signs/338.webp": [
+  "Apskritimas raudonu kraštu. Automobilis ir oranžinis sprogimo simbolis virš jo.",
+  "Red-bordered circle. Car with an orange explosion symbol above it."
+ ],
+ "/signs/339.webp": [
+  "Apskritimas raudonu kraštu. Oranžinė cisterna virš mėlynų bangų.",
+  "Red-bordered circle. Orange tanker above blue waves."
+ ],
+ "/signs/340.webp": [
+  "Apskritimas raudonu kraštu. Paspirtukas su elektros kištuku.",
+  "Red-bordered circle. Kick scooter with an electric plug."
+ ],
+ "/signs/341.webp": [
+  "Apskritimas raudonu kraštu. Prikabinamas namelis su langu.",
+  "Red-bordered circle. Caravan with a window."
+ ],
+ "/signs/401.webp": [
+  "Mėlynas skritulys. Balta rodyklė tiesiai aukštyn.",
+  "Blue circle. White arrow straight up."
+ ],
+ "/signs/402.webp": [
+  "Mėlynas skritulys. Balta rodyklė į dešinę.",
+  "Blue circle. White arrow to the right."
+ ],
+ "/signs/403.webp": [
+  "Mėlynas skritulys. Balta rodyklė į kairę.",
+  "Blue circle. White arrow to the left."
+ ],
+ "/signs/404.webp": [
+  "Mėlynas skritulys. Rodyklės tiesiai ir į dešinę.",
+  "Blue circle. Arrows straight ahead and right."
+ ],
+ "/signs/405.webp": [
+  "Mėlynas skritulys. Rodyklės tiesiai ir į kairę.",
+  "Blue circle. Arrows straight ahead and left."
+ ],
+ "/signs/406.webp": [
+  "Mėlynas skritulys. Rodyklės į kairę ir į dešinę.",
+  "Blue circle. Arrows left and right."
+ ],
+ "/signs/407.webp": [
+  "Mėlynas skritulys. Rodyklė įstrižai žemyn į dešinę.",
+  "Blue circle. Arrow diagonally down-right."
+ ],
+ "/signs/408.webp": [
+  "Mėlynas skritulys. Rodyklė įstrižai žemyn į kairę.",
+  "Blue circle. Arrow diagonally down-left."
+ ],
+ "/signs/409.webp": [
+  "Mėlynas skritulys. Dvi rodyklės įstrižai žemyn į abi puses.",
+  "Blue circle. Two arrows pointing diagonally down and apart."
+ ],
+ "/signs/410.webp": [
+  "Mėlynas skritulys. Trys baltos rodyklės ratu prieš laikrodžio rodyklę.",
+  "Blue circle. Three white arrows in an anticlockwise circle."
+ ],
+ "/signs/411.webp": [
+  "Mėlynas skritulys. Baltas dviratis.",
+  "Blue circle. White bicycle."
+ ],
+ "/signs/412.webp": [
+  "Mėlynas skritulys. Suaugęs žmogus su vaiku.",
+  "Blue circle. An adult with a child."
+ ],
+ "/signs/413.webp": [
+  "Mėlynas skritulys. Viršuje suaugęs žmogus su vaiku, apačioje dviratis.",
+  "Blue circle. Adult with a child above a bicycle."
+ ],
+ "/signs/413-2.webp": [
+  "Mėlynas skritulys. Vertikali linija. Kairėje dviratis, dešinėje suaugęs žmogus su vaiku.",
+  "Blue circle. A vertical line. Bicycle on the left, adult with a child on the right."
+ ],
+ "/signs/414.webp": [
+  "Mėlynas skritulys. Baltas skaičius 70.",
+  "Blue circle. White number 70."
+ ],
+ "/signs/415.webp": [
+  "Mėlynas skritulys. Baltas skaičius 70 perbrauktas raudonai.",
+  "Blue circle. White number 70 crossed out in red."
+ ],
+ "/signs/416.webp": [
+  "Baltas fonas. Viršuje oranžinė plokštė ir ašis. Apačioje mėlynas skritulys su rodykle tiesiai.",
+  "White background. Orange panel and axle above a blue disc with a straight-ahead arrow."
+ ],
+ "/signs/501.webp": [
+  "Žalias fonas. Balti lygiagretūs keliai ir virš jų skersinis tiltas.",
+  "Green background. White parallel carriageways and an overpass."
+ ],
+ "/signs/502.webp": [
+  "Žalias fonas. Lygiagrečių kelių ir tilto simbolis perbrauktas raudonai.",
+  "Green background. Parallel carriageways and overpass crossed out in red."
+ ],
+ "/signs/503.webp": [
+  "Mėlynas stačiakampis. Stambi balta rodyklė tiesiai aukštyn.",
+  "Blue rectangle. A large white arrow straight up."
+ ],
+ "/signs/504.webp": [
+  "Mėlynas stačiakampis. Kairėje rodyklė žemyn, dešinėje rodyklė aukštyn.",
+  "Blue rectangle. Down arrow on the left and up arrow on the right."
+ ],
+ "/signs/505.webp": [
+  "Mėlynas stačiakampis. Ilga balta rodyklė į dešinę.",
+  "Blue rectangle. Long white arrow pointing right."
+ ],
+ "/signs/506.webp": [
+  "Mėlynas stačiakampis. Ilga balta rodyklė į kairę.",
+  "Blue rectangle. Long white arrow pointing left."
+ ],
+ "/signs/507.webp": [
+  "Mėlynas stačiakampis. Trys juostos. Kairėje tiesiai ir į kairę, viduryje tiesiai, dešinėje į dešinę.",
+  "Blue rectangle. Three lanes. Left lane ahead or left, middle ahead, right lane right."
+ ],
+ "/signs/508.webp": [
+  "Mėlynas stačiakampis. Tarp brūkšninių linijų rodyklė tiesiai.",
+  "Blue rectangle. An arrow straight ahead between broken lines."
+ ],
+ "/signs/509.webp": [
+  "Mėlynas stačiakampis. Tarp brūkšninių linijų rodyklė suka į dešinę.",
+  "Blue rectangle. Right-turn arrow between broken lines."
+ ],
+ "/signs/510.webp": [
+  "Mėlynas stačiakampis. Tarp brūkšninių linijų rodyklė suka į kairę.",
+  "Blue rectangle. Left-turn arrow between broken lines."
+ ],
+ "/signs/511.webp": [
+  "Mėlynas stačiakampis. Tarp brūkšninių linijų rodyklė tiesiai ir į dešinę.",
+  "Blue rectangle. Arrow straight ahead and right between broken lines."
+ ],
+ "/signs/512.webp": [
+  "Mėlynas stačiakampis. Tarp brūkšninių linijų rodyklė tiesiai ir į kairę.",
+  "Blue rectangle. Arrow straight ahead and left between broken lines."
+ ],
+ "/signs/513.webp": [
+  "Mėlynas stačiakampis. Nuo tiesios rodyklės į dešinę atsišakoja antra.",
+  "Blue rectangle. A second forward arrow branches off to the right."
+ ],
+ "/signs/514.webp": [
+  "Mėlynas stačiakampis. Trys rodyklės aukštyn. Nuo vidurinės atsišakoja kairioji.",
+  "Blue rectangle. Three forward arrows. The left one branches off the middle arrow."
+ ],
+ "/signs/515.webp": [
+  "Mėlynas stačiakampis. Dešinės juostos linija įsilieja į vidurinę rodyklę. Kairėje rodyklė tiesiai.",
+  "Blue rectangle. Right lane merges into the middle arrow. A straight arrow on the left."
+ ],
+ "/signs/516.webp": [
+  "Mėlynas stačiakampis. Kairioji linija įsilieja į dešinės juostos rodyklę.",
+  "Blue rectangle. Left lane merges into the right forward arrow."
+ ],
+ "/signs/517.webp": [
+  "Mėlynas stačiakampis. Dvi rodyklės žemyn ir viena aukštyn.",
+  "Blue rectangle. Two down arrows and one up arrow."
+ ],
+ "/signs/518.webp": [
+  "Mėlynas stačiakampis. Viena rodyklė žemyn ir dvi aukštyn.",
+  "Blue rectangle. One down arrow and two up arrows."
+ ],
+ "/signs/519.webp": [
+  "Mėlynas stačiakampis. Rodyklė žemyn, dvi rodyklės aukštyn pasislenka į dešinę.",
+  "Blue rectangle. One down arrow and two up arrows shifting right."
+ ],
+ "/signs/520.webp": [
+  "Mėlynas stačiakampis. Viena rodyklė žemyn, dvi aukštyn. Ant vidurinės sunkvežimis raudoname apskritime.",
+  "Blue rectangle. One down arrow and two up arrows. A lorry in a red circle on the middle arrow."
+ ],
+ "/signs/521.webp": [
+  "Mėlynas stačiakampis. Ant tiesios rodyklės sunkvežimis raudoname apskritime. Atšaka į dešinę.",
+  "Blue rectangle. A lorry in a red circle on a straight arrow with a branch to the right."
+ ],
+ "/signs/522.webp": [
+  "Mėlynas stačiakampis. Trys rodyklės aukštyn. Dešinioji kyla iš šono ir pasislenka kairėn.",
+  "Blue rectangle. Three forward arrows. The right one enters from the side and shifts left."
+ ],
+ "/signs/522-2.webp": [
+  "Mėlynas stačiakampis. Dvi tiesios įstrižos rodyklės ir į dešinę linkstanti rodyklė.",
+  "Blue rectangle. Two straight diagonal arrows and a third bending right."
+ ],
+ "/signs/523.webp": [
+  "Baltas fonas. Trys juostų rodyklės. Autobusas ant dešinės rodyklės aukštyn.",
+  "White background. Three lane arrows. Bus on the rightmost upward arrow."
+ ],
+ "/signs/524.webp": [
+  "Baltas fonas. Trys juostų rodyklės. Autobusas ant kairės rodyklės žemyn.",
+  "White background. Three lane arrows. Bus on the leftmost downward arrow."
+ ],
+ "/signs/525.webp": [
+  "Mėlynas stačiakampis. Autobusas ir rodyklė į kairę virš rodyklės į dešinę.",
+  "Blue rectangle. Bus and left arrow above a right arrow."
+ ],
+ "/signs/526.webp": [
+  "Mėlynas stačiakampis. Rodyklė į kairę virš autobuso ir rodyklės į dešinę.",
+  "Blue rectangle. Left arrow above a bus and right arrow."
+ ],
+ "/signs/527.webp": [
+  "Mėlynas stačiakampis. Balta rodyklė apsisuka per kairę ir leidžiasi žemyn.",
+  "Blue rectangle. White arrow curves back to the left and down."
+ ],
+ "/signs/528.webp": [
+  "Mėlynas stačiakampis. Balta raidė P.",
+  "Blue rectangle. White letter P."
+ ],
+ "/signs/529.webp": [
+  "Mėlynas stačiakampis. P ir laikrodžio ciferblatas su užrašu 2 h.",
+  "Blue rectangle. P and a clock face marked 2 h."
+ ],
+ "/signs/530.webp": [
+  "Mėlynas stačiakampis. P ir užrašas 8–20 h.",
+  "Blue rectangle. P and the hours 8–20 h."
+ ],
+ "/signs/531.webp": [
+  "Mėlynas stačiakampis. P, užrašas „Rezervuota“ ir 30 m tarp dviejų rodyklių aukštyn.",
+  "Blue rectangle. P, the word Rezervuota and 30 m between two up arrows."
+ ],
+ "/signs/532.webp": [
+  "Mėlynas stačiakampis. P, pliusas ir autobuso simbolis.",
+  "Blue rectangle. P, a plus sign and a bus."
+ ],
+ "/signs/533.webp": [
+  "Mėlynas stačiakampis. Baltame trikampyje žmogus eina dryžiais į dešinę.",
+  "Blue rectangle. Person walking to the right across stripes inside a white triangle."
+ ],
+ "/signs/534.webp": [
+  "Mėlynas stačiakampis. Baltame trikampyje žmogus eina dryžiais į kairę.",
+  "Blue rectangle. Person walking to the left across stripes inside a white triangle."
+ ],
+ "/signs/535.webp": [
+  "Mėlynas stačiakampis. Žmogus leidžiasi laiptais į dešinę.",
+  "Blue rectangle. Person walking down steps towards the right."
+ ],
+ "/signs/536.webp": [
+  "Mėlynas stačiakampis. Žmogus leidžiasi laiptais į kairę.",
+  "Blue rectangle. Person walking down steps towards the left."
+ ],
+ "/signs/537.webp": [
+  "Mėlynas stačiakampis. Žmogus kyla laiptais į dešinę.",
+  "Blue rectangle. Person walking up steps towards the right."
+ ],
+ "/signs/538.webp": [
+  "Mėlynas stačiakampis. Žmogus kyla laiptais į kairę.",
+  "Blue rectangle. Person walking up steps towards the left."
+ ],
+ "/signs/539.webp": [
+  "Mėlynas stačiakampis. Baltas skaičius 50.",
+  "Blue rectangle. White number 50."
+ ],
+ "/signs/540.webp": [
+  "Baltas fonas. ZONA. Perbrauktas mėlynas skritulys. 8–18 h.",
+  "White background. ZONA. Blue disc with a diagonal bar. 8–18 h."
+ ],
+ "/signs/541.webp": [
+  "Baltas fonas. ZONA. P mėlyname kvadrate.",
+  "White background. ZONA. P in a blue square."
+ ],
+ "/signs/542.webp": [
+  "Baltas fonas. ZONA. Skaičius 40 raudoname apskritime.",
+  "White background. ZONA. 40 within a red circle."
+ ],
+ "/signs/543.webp": [
+  "Baltas fonas. ZONA. Skritulį ir 8–18 h kerta įstrižos linijos.",
+  "White background. ZONA. Disc and 8–18 h crossed by diagonal lines."
+ ],
+ "/signs/544.webp": [
+  "Baltas fonas. ZONA. Raidę P kerta įstrižos linijos.",
+  "White background. ZONA. P crossed by diagonal lines."
+ ],
+ "/signs/545.webp": [
+  "Baltas fonas. ZONA. Apskritimą su 40 kerta įstrižos linijos.",
+  "White background. ZONA. Circle containing 40 crossed by diagonal lines."
+ ],
+ "/signs/546.webp": [
+  "Baltas laukelis mėlyname fone. Arka, po ja 700 m tarp rodyklių aukštyn.",
+  "White panel on blue. Arch with 700 m between upward arrows below."
+ ],
+ "/signs/547.webp": [
+  "Baltas laukelis mėlyname fone. Arka perbraukta raudonai.",
+  "White panel on blue. Arch crossed out in red."
+ ],
+ "/signs/548.webp": [
+  "Baltas laukelis mėlyname fone. Autobuso siluetas.",
+  "White panel on blue. Bus silhouette."
+ ],
+ "/signs/549.webp": [
+  "Baltas laukelis mėlyname fone. Užrašas TAKSI ir lengvasis automobilis.",
+  "White panel on blue. The word TAKSI and a car."
+ ],
+ "/signs/550.webp": [
+  "Baltas fonas. Juodas užrašas VILNIUS.",
+  "White background. VILNIUS in black."
+ ],
+ "/signs/550-2.webp": [
+  "Baltas fonas. Užrašas VILNIUS ir pastatų siluetai.",
+  "White background. VILNIUS and a skyline."
+ ],
+ "/signs/550-3.webp": [
+  "Baltas fonas. Juodi pastatų siluetai.",
+  "White background. A black skyline."
+ ],
+ "/signs/551.webp": [
+  "Mėlyname fone KAUNAS 100, po juo baltame fone perbraukta VILNIUS.",
+  "KAUNAS 100 on blue above VILNIUS crossed out on white."
+ ],
+ "/signs/551-2.webp": [
+  "Baltas fonas. Užrašas VILNIUS ir pastatų siluetai perbraukti raudonai.",
+  "White background. VILNIUS and a skyline crossed out in red."
+ ],
+ "/signs/551-3.webp": [
+  "Baltas fonas. Pastatų siluetai perbraukti raudonai.",
+  "White background. Skyline crossed out in red."
+ ],
+ "/signs/552.webp": [
+  "Mėlynas stačiakampis. Žmogus, kamuolys, vaikas, automobilis ir namas.",
+  "Blue rectangle. Adult, ball, child, car and house."
+ ],
+ "/signs/553.webp": [
+  "Mėlynas stačiakampis. Žmogaus, vaiko, automobilio ir namo vaizdas perbrauktas raudonai.",
+  "Blue rectangle. Adult, child, car and house crossed out in red."
+ ],
+ "/signs/554.webp": [
+  "Baltas fonas. Juodas užrašas STOP.",
+  "White background. STOP in black."
+ ],
+ "/signs/555.webp": [
+  "Mėlynas stačiakampis. Baltas automobilis iš priekio.",
+  "Blue rectangle. White car seen from the front."
+ ],
+ "/signs/556.webp": [
+  "Mėlynas stačiakampis. Baltas automobilis perbrauktas raudonai.",
+  "Blue rectangle. White car crossed out in red."
+ ],
+ "/signs/557.webp": [
+  "Baltas fonas. Kairė rodyklė žemyn. Dešinė kyla apjuosdama salelę.",
+  "White background. Left arrow down. Right arrow curves up around an island."
+ ],
+ "/signs/558.webp": [
+  "Mėlynas stačiakampis. Balta brūkšninė linija kairėje, dešinėje ištisinė linija išlinksta į šoną.",
+  "Blue rectangle. Broken white line on the left with a solid line bending out on the right."
+ ],
+ "/signs/559.webp": [
+  "Mėlynas stačiakampis. Dviračių gatvė. Dviratininkas, automobilis ir 30 raudoname apskritime.",
+  "Blue rectangle. Dviračių gatvė. Cyclist, car and 30 in a red circle."
+ ],
+ "/signs/560.webp": [
+  "Mėlynas stačiakampis. Dviratininko ir automobilio ženklas su skaičiumi 30 perbrauktas raudonai.",
+  "Blue rectangle. Cyclist and car symbol with 30 crossed out in red."
+ ],
+ "/signs/561.webp": [
+  "Baltas fonas. ZONA. Automobilis ir dūmai perbraukti raudonai.",
+  "White background. ZONA. Car and exhaust crossed out in red."
+ ],
+ "/signs/562.webp": [
+  "Baltas fonas. ZONA. Pilką automobilio ir dūmų vaizdą kerta įstrižos linijos.",
+  "White background. ZONA. Grey car and exhaust crossed by diagonal lines."
+ ],
+ "/signs/601.webp": [
+  "Žalias fonas. Schema. Tiesiai A1, E85 Klaipėda. Po 500 m į dešinę A12, E77 Tauragės ir Šiaulių link.",
+  "Green background. Diagram. Ahead A1, E85 Klaipėda. In 500 m right onto A12, E77 towards Tauragė and Šiauliai."
+ ],
+ "/signs/602.webp": [
+  "Mėlynas stačiakampis. Žiedas už 300 m. Kairėje Šumskas, tiesiai 106 Kauno link, dešinėje Vilnius.",
+  "Blue rectangle. Roundabout in 300 m. Šumskas left, 106 towards Kaunas ahead and Vilnius right."
+ ],
+ "/signs/603.webp": [
+  "Baltas fonas. Po 150 m kairėn Kėdainiai ir Utena. Tiesiai centras su sunkvežimio ženklu raudoname apskritime.",
+  "White background. Kėdainiai and Utena left in 150 m. Centre ahead with a lorry in a red circle."
+ ],
+ "/signs/604.webp": [
+  "Mėlynas stačiakampis. Klaipėda, A1 ir E85 tarp rodyklių aukštyn.",
+  "Blue rectangle. Klaipėda, A1 and E85 between up arrows."
+ ],
+ "/signs/604-2.webp": [
+  "Mėlynas stačiakampis. Lėktuvas, Jonava, Utena, A6 ir E262. Rodyklė aukštyn į dešinę.",
+  "Blue rectangle. Aircraft, Jonava, Utena, A6 and E262. Arrow up-right."
+ ],
+ "/signs/604-3.webp": [
+  "Mėlynas stačiakampis. Tiesiai A1 E85 Klaipėda. Įstrižai dešinėn Ryga A8 E67.",
+  "Blue rectangle. A1 E85 Klaipėda ahead. Riga A8 E67 diagonally right."
+ ],
+ "/signs/605.webp": [
+  "Žalias fonas. Automagistralės simbolis, Klaipėda 15 ir rodyklė į dešinę.",
+  "Green background. Motorway symbol, Klaipėda 15 and right arrow."
+ ],
+ "/signs/606.webp": [
+  "Mėlynas stačiakampis. Automobilio simbolis, Radviliškis 8 ir rodyklė į dešinę.",
+  "Blue rectangle. Car symbol, Radviliškis 8 and right arrow."
+ ],
+ "/signs/607.webp": [
+  "Baltas fonas. Rodyklė į kairę ir CENTRAS 1.",
+  "White background. Left arrow with CENTRAS 1."
+ ],
+ "/signs/608.webp": [
+  "Mėlynose eilutėse tiesiai Šiauliai 71, kairėn Kelmė 20. Baltoje dešinėn centras 1.",
+  "Blue rows show Šiauliai 71 ahead and Kelmė 20 left. White row shows Centras 1 right."
+ ],
+ "/signs/609.webp": [
+  "Mėlynas stačiakampis. Maršruto linija vingiuoja per dešinę iki rodyklės į kairę. Tiesioginio posūkio rodyklė perbraukta.",
+  "Blue rectangle. Route loops right to reach a left arrow. The direct left turn is crossed out."
+ ],
+ "/signs/610.webp": [
+  "Mėlynas stačiakampis. Balta rodyklė aukštyn greta sunkvežimio.",
+  "Blue rectangle. White up arrow beside a lorry."
+ ],
+ "/signs/611.webp": [
+  "Mėlynas stačiakampis. Balta vertikali linija baigiasi raudonu skersiniu.",
+  "Blue rectangle. Vertical white line ends in a red bar."
+ ],
+ "/signs/612.webp": [
+  "Mėlynas stačiakampis. Baltas užrašas KURŠĖNAI.",
+  "Blue rectangle. KURŠĖNAI in white."
+ ],
+ "/signs/613.webp": [
+  "Mėlynas stačiakampis. KAUNAS 100 virš raudonai perbraukto užrašo ALGIAI.",
+  "Blue rectangle. KAUNAS 100 above ALGIAI crossed out in red."
+ ],
+ "/signs/614.webp": [
+  "Mėlynas stačiakampis. MINIJA virš banguotos linijos.",
+  "Blue rectangle. MINIJA above a wavy line."
+ ],
+ "/signs/615.webp": [
+  "Mėlynas stačiakampis. Baltas užrašas KAUNO apskr.",
+  "Blue rectangle. The words KAUNO apskr. in white."
+ ],
+ "/signs/616.webp": [
+  "Baltas fonas. BRAŠKIŲ g. virš dvipusės horizontalios rodyklės.",
+  "White background. BRAŠKIŲ g. above a double-ended horizontal arrow."
+ ],
+ "/signs/617.webp": [
+  "Baltas fonas. Juodas užrašas LAUKŲ g.",
+  "White background. LAUKŲ g. in black."
+ ],
+ "/signs/618.webp": [
+  "Mėlynas stačiakampis. A1, E85, Kaunas 92 ir Klaipėda 303.",
+  "Blue rectangle. A1, E85, Kaunas 92 and Klaipėda 303."
+ ],
+ "/signs/619.webp": [
+  "Mėlynas stačiakampis. LT, lengvasis automobilis ir lentelė su skaičiais 50, 90, 130, 120 bei 70 prie skirtingų simbolių.",
+  "Blue rectangle. LT, a car and a panel with 50, 90, 130, 120 and 70 beside different symbols."
+ ],
+ "/signs/620.webp": [
+  "Mėlynas stačiakampis. Baltas skaičius 205.",
+  "Blue rectangle. White number 205."
+ ],
+ "/signs/621.webp": [
+  "Žalias fonas. Baltas skaičius 147.",
+  "Green background. White number 147."
+ ],
+ "/signs/622.webp": [
+  "Mėlynas stačiakampis. Baltas skaičius 2222.",
+  "Blue rectangle. White number 2222."
+ ],
+ "/signs/622-2.webp": [
+  "Žalias fonas. Baltas užrašas E262.",
+  "Green background. White E262."
+ ],
+ "/signs/622-3.webp": [
+  "Geltonas fonas. Skaičius 129 vientisame rėmelyje.",
+  "Yellow background. 129 with a solid border."
+ ],
+ "/signs/622-4.webp": [
+  "Geltonas fonas. Skaičius 129 brūkšniniame rėmelyje.",
+  "Yellow background. 129 with a dashed border."
+ ],
+ "/signs/622-5.webp": [
+  "Baltas A1 raudoname stačiakampyje.",
+  "White A1 on a red rectangle."
+ ],
+ "/signs/622-6.webp": [
+  "Baltas A1 raudoname stačiakampyje su brūkšniniu rėmeliu.",
+  "White A1 on a red rectangle with a dashed border."
+ ],
+ "/signs/622-7.webp": [
+  "Dviratis, 5 raudoname fone ir 13 žvaigždžių rate.",
+  "Bicycle, 5 on red and 13 surrounded by stars."
+ ],
+ "/signs/623.webp": [
+  "Geltonas laukelis su 186 ir balta rodyklė įstrižai dešinėn.",
+  "Yellow panel with 186 and a white arrow up-right."
+ ],
+ "/signs/623-2.webp": [
+  "Rodyklė aukštyn greta A2 ir A1. A1 rėmelis brūkšninis.",
+  "Up arrow beside A2 and A1. A1 has a dashed border."
+ ],
+ "/signs/623-3.webp": [
+  "Mėlynas stačiakampis. Rodyklė kairėn prie skaičiaus 1170.",
+  "Blue rectangle. Left arrow beside 1170."
+ ],
+ "/signs/623-4.webp": [
+  "Dviratis, 5, skaičius 13 tarp žvaigždžių ir rodyklė įstrižai dešinėn.",
+  "Bicycle, 5, the number 13 among stars and an up-right arrow."
+ ],
+ "/signs/623-5.webp": [
+  "Palanga 10, Šventoji 24, dviratis, 10 tarp žvaigždžių ir rodyklė dešinėn.",
+  "Palanga 10, Šventoji 24, bicycle, 10 among stars and a right arrow."
+ ],
+ "/signs/624.webp": [
+  "Geltonas fonas. Lomeniai ir Palomenė. Tiesi atkarpa su tuščiu raudonu apskritimu, kita linija eina iš kairės.",
+  "Yellow background. Lomeniai and Palomenė. Empty red circle on the straight section, another route to its left."
+ ],
+ "/signs-2027/624-1.png": [
+  "Geltonas fonas. Lomeniai ir Palomenė, 100 m. Tiesioje atkarpoje raudonas skritulys su balta juosta, linija lankstu kairėje.",
+  "Yellow background. Lomeniai and Palomenė, 100 m. Red disc with a white bar on the straight section, route around to the left."
+ ],
+ "/signs-2027/624-2.png": [
+  "Geltonas fonas. Lomeniai ir Palomenė, 100 m. Tuščias raudonas apskritimas tiesioje atkarpoje, linija lankstu kairėje.",
+  "Yellow background. Lomeniai and Palomenė, 100 m. Empty red circle on the straight section, route around to the left."
+ ],
+ "/signs/625.webp": [
+  "Geltonas fonas. Rodyklė tiesiai, užrašas „Apylanka“ ir mėlynas laukelis su schema.",
+  "Yellow background. Straight arrow, the word Apylanka and a blue box with a diagram."
+ ],
+ "/signs/626.webp": [
+  "Geltonas fonas. Rodyklė tiesiai ir užrašas „Apylanka“.",
+  "Yellow background. Straight arrow and the word Apylanka."
+ ],
+ "/signs/627.webp": [
+  "Geltonas fonas. Viena rodyklė tiesiai. Kita iš dešinės linksta į kairę.",
+  "Yellow background. One straight arrow. A second bends from the right to the left."
+ ],
+ "/signs/627-2.webp": [
+  "Geltonas fonas. Dvi rodyklės pasislenka į dešinę. Ant kairiosios 2,5 m raudoname apskritime.",
+  "Yellow background. Two arrows shift right. The left one bears 2.5 m in a red circle."
+ ],
+ "/signs/628.webp": [
+  "Rudas fonas. Kernavės archeologinė vietovė, skaičius 1, paveldo simboliai ir rodyklė dešinėn.",
+  "Brown background. Kernavė archaeological site, number 1, heritage symbols and right arrow."
+ ],
+ "/signs/628-2.webp": [
+  "Rudas fonas. Pilies piešinys, Trakų salos pilis 4 ir rodyklė dešinėn.",
+  "Brown background. Castle drawing, Trakai Island Castle 4 and right arrow."
+ ],
+ "/signs/629.webp": [
+  "Rudas fonas. Paveldo simboliai ir Kernavės archeologinės vietovės pavadinimas.",
+  "Brown background. Heritage symbols and the name of Kernavė archaeological site."
+ ],
+ "/signs/635.webp": [
+  "Mėlynas stačiakampis. Užrašas „Lietuvos Respublika“ geltonų žvaigždžių rate.",
+  "Blue rectangle. The words Lietuvos Respublika within a circle of yellow stars."
+ ],
+ "/signs/636.webp": [
+  "Baltas laukelis mėlyname fone. Lenktos bangos, motociklas ir automobilis.",
+  "White panel on blue. Curved waves, motorcycle and car."
+ ],
+ "/signs/636-2.webp": [
+  "Baltas fonas. Juodas fotoaparato siluetas.",
+  "White background. Black camera silhouette."
+ ],
+ "/signs/637.webp": [
+  "Geltonas fonas. Dvi rodyklės žemyn ir dvi aukštyn.",
+  "Yellow background. Two down arrows and two up arrows."
+ ],
+ "/signs/637-2.webp": [
+  "Geltonas fonas. Viena rodyklė žemyn ir dvi aukštyn. Ant vidurinės 2,2 m raudoname apskritime.",
+  "Yellow background. One down arrow and two up arrows. Middle arrow marked 2.2 m in a red circle."
+ ],
+ "/signs/701.webp": [
+  "Baltas laukelis mėlyname fone. Raudonas kryžius.",
+  "White panel on blue. Red cross."
+ ],
+ "/signs/702.webp": [
+  "Baltas laukelis mėlyname fone. Lova ir raudonas kryžius.",
+  "White panel on blue. Bed with a red cross."
+ ],
+ "/signs/703.webp": [
+  "Baltas laukelis mėlyname fone. Degalų kolonėlė su žarna.",
+  "White panel on blue. Fuel pump with a hose."
+ ],
+ "/signs/704.webp": [
+  "Baltas laukelis mėlyname fone. Veržliaraktis.",
+  "White panel on blue. Spanner."
+ ],
+ "/signs/705.webp": [
+  "Baltas laukelis mėlyname fone. Automobilis po vandens srove.",
+  "White panel on blue. Car under a spray of water."
+ ],
+ "/signs/707.webp": [
+  "Baltas laukelis mėlyname fone. Sukryžiuoti šaukštas ir šakutė.",
+  "White panel on blue. Crossed spoon and fork."
+ ],
+ "/signs/708.webp": [
+  "Baltas laukelis mėlyname fone. Puodelis su lėkštute.",
+  "White panel on blue. Cup and saucer."
+ ],
+ "/signs/709.webp": [
+  "Baltas laukelis mėlyname fone. Lova su pagalve.",
+  "White panel on blue. Bed with pillow."
+ ],
+ "/signs/710.webp": [
+  "Baltas laukelis mėlyname fone. Palapinė.",
+  "White panel on blue. Tent."
+ ],
+ "/signs/711.webp": [
+  "Baltas laukelis mėlyname fone. Prikabinamas namelis.",
+  "White panel on blue. Caravan."
+ ],
+ "/signs/712.webp": [
+  "Baltas laukelis mėlyname fone. Palapinė ir prikabinamas namelis.",
+  "White panel on blue. Tent and caravan."
+ ],
+ "/signs/713.webp": [
+  "Baltas laukelis mėlyname fone. Medis ir suolelis.",
+  "White panel on blue. Tree and bench."
+ ],
+ "/signs/714.webp": [
+  "Baltas laukelis mėlyname fone. Juodas užrašas POLICIJA.",
+  "White panel on blue. POLICIJA in black."
+ ],
+ "/signs/715.webp": [
+  "Baltas laukelis mėlyname fone. Raidės WC.",
+  "White panel on blue. Letters WC."
+ ],
+ "/signs/716.webp": [
+  "Baltas laukelis mėlyname fone. Žmogaus galva virš bangų.",
+  "White panel on blue. A person's head above waves."
+ ],
+ "/signs/718.webp": [
+  "Baltas laukelis mėlyname fone. Vanduo teka iš čiaupo.",
+  "White panel on blue. Water flowing from a tap."
+ ],
+ "/signs/719.webp": [
+  "Baltas laukelis mėlyname fone. Juodas užrašas MUITINĖ.",
+  "White panel on blue. MUITINĖ in black."
+ ],
+ "/signs/720.webp": [
+  "Baltas laukelis mėlyname fone. Lėktuvo siluetas.",
+  "White panel on blue. An aircraft silhouette."
+ ],
+ "/signs/722.webp": [
+  "Baltas laukelis mėlyname fone. Raidė i ir užrašas „Turizmo informacija“.",
+  "White panel on blue. Letter i and the words Turizmo informacija."
+ ],
+ "/signs/723.webp": [
+  "Baltas laukelis mėlyname fone. Eglė ir namelis.",
+  "White panel on blue. Fir tree and house."
+ ],
+ "/signs/724.webp": [
+  "Baltas laukelis mėlyname fone. Namelis su sukryžiuotomis stogo puošmenomis.",
+  "White panel on blue. House with crossed roof ornaments."
+ ],
+ "/signs/726.webp": [
+  "Baltas laukelis mėlyname fone. Žuvis prie kabliuko.",
+  "White panel on blue. A fish by a hook."
+ ],
+ "/signs/727.webp": [
+  "Baltas laukelis mėlyname fone. Žmogus su golfo lazda.",
+  "White panel on blue. Person with a golf club."
+ ],
+ "/signs/728.webp": [
+  "Baltas laukelis mėlyname fone. Žmogus ant žirgo.",
+  "White panel on blue. A rider on horseback."
+ ],
+ "/signs/729.webp": [
+  "Baltas laukelis mėlyname fone. Slidininkas ant šlaito laikosi už lyno.",
+  "White panel on blue. Skier holding a cable on a slope."
+ ],
+ "/signs/730.webp": [
+  "Baltas laukelis mėlyname fone. Autobusas po stogo kontūru.",
+  "White panel on blue. Bus below a roof outline."
+ ],
+ "/signs/731.webp": [
+  "Baltas laukelis mėlyname fone. Lokomotyvas po stogo kontūru.",
+  "White panel on blue. Locomotive below a roof outline."
+ ],
+ "/signs/732.webp": [
+  "Baltas laukelis mėlyname fone. Laivas ant bangų.",
+  "White panel on blue. Ship on waves."
+ ],
+ "/signs/733.webp": [
+  "Baltas laukelis mėlyname fone. Raidė R tarp horizontalių sparnų.",
+  "White panel on blue. Letter R between horizontal wings."
+ ],
+ "/signs/734.webp": [
+  "Baltas laukelis mėlyname fone. Automobilis virš skritulio su padalomis.",
+  "White panel on blue. Car above a disc with markings."
+ ],
+ "/signs/735.webp": [
+  "Baltas laukelis mėlyname fone. Kolonėlė, automobilis su laidu ir rodyklė kairėn su užrašu 200 m.",
+  "White panel on blue. Pump, a car with a power cord and left arrow marked 200 m."
+ ],
+ "/signs/736.webp": [
+  "Baltas laukelis mėlyname fone. Pastatas su aukštais kaminais.",
+  "White panel on blue. Building with tall chimneys."
+ ],
+ "/signs/801.webp": [
+  "Balta lentelė. Užrašas 400 m.",
+  "White plate. The marking 400 m."
+ ],
+ "/signs/802.webp": [
+  "Balta lentelė. 100 m ir maža rodyklė dešinėn.",
+  "White plate. 100 m and a small arrow to the right."
+ ],
+ "/signs/803.webp": [
+  "Balta lentelė. Maža rodyklė kairėn ir 25 m.",
+  "White plate. Small left arrow and 25 m."
+ ],
+ "/signs/804.webp": [
+  "Balta lentelė. Užrašas STOP virš 250 m.",
+  "White plate. STOP above 250 m."
+ ],
+ "/signs/805.webp": [
+  "Balta lentelė. 100 m tarp dviejų aukštyn nukreiptų rodyklių.",
+  "White plate. 100 m between two upward arrows."
+ ],
+ "/signs/806.webp": [
+  "Balta lentelė. Rodyklė aukštyn virš 20 m.",
+  "White plate. Up arrow above 20 m."
+ ],
+ "/signs/807.webp": [
+  "Balta lentelė. Dvipusė vertikali rodyklė aukštyn ir žemyn.",
+  "White plate. Vertical double-ended arrow pointing up and down."
+ ],
+ "/signs/808.webp": [
+  "Balta lentelė. Viena rodyklė žemyn.",
+  "White plate. One downward arrow."
+ ],
+ "/signs/809.webp": [
+  "Balta lentelė. 20 m virš ilgos rodyklės į dešinę.",
+  "White plate. 20 m above a long arrow to the right."
+ ],
+ "/signs/810.webp": [
+  "Balta lentelė. 40 m virš ilgos rodyklės į kairę.",
+  "White plate. 40 m above a long arrow to the left."
+ ],
+ "/signs/811.webp": [
+  "Balta lentelė. 20 m virš horizontalios rodyklės į abi puses.",
+  "White plate. 20 m above a double-ended horizontal arrow."
+ ],
+ "/signs/812.webp": [
+  "Balta lentelė. Viena ilga rodyklė į dešinę.",
+  "White plate. A single long arrow to the right."
+ ],
+ "/signs/813.webp": [
+  "Balta lentelė. Viena ilga rodyklė į kairę.",
+  "White plate. A single long arrow to the left."
+ ],
+ "/signs/814.webp": [
+  "Balta lentelė. Horizontali rodyklė į abi puses.",
+  "White plate. Double-ended horizontal arrow."
+ ],
+ "/signs/815.webp": [
+  "Balta lentelė. Sunkvežimis su kėbulu iš šono.",
+  "White plate. Side view of a lorry with a box body."
+ ],
+ "/signs/816.webp": [
+  "Balta lentelė. Sunkvežimis su priekaba.",
+  "White plate. Lorry with trailer."
+ ],
+ "/signs/817.webp": [
+  "Balta lentelė. Lengvasis automobilis.",
+  "White plate. Passenger car."
+ ],
+ "/signs/818.webp": [
+  "Balta lentelė. Autobusas.",
+  "White plate. Bus."
+ ],
+ "/signs/819.webp": [
+  "Balta lentelė. Traktorius.",
+  "White plate. Tractor."
+ ],
+ "/signs/820.webp": [
+  "Balta lentelė. Motociklininkas.",
+  "White plate. Motorcyclist."
+ ],
+ "/signs/821.webp": [
+  "Balta lentelė. Dviratis.",
+  "White plate. Bicycle."
+ ],
+ "/signs/822.webp": [
+  "Balta lentelė. Raudona šešių spindulių žvaigždutė.",
+  "White plate. Red six-pointed asterisk."
+ ],
+ "/signs/823.webp": [
+  "Balta lentelė. Du sukryžiuoti plaktukai.",
+  "White plate. Two crossed hammers."
+ ],
+ "/signs/824.webp": [
+  "Balta lentelė. Romėniški skaitmenys III–VI.",
+  "White plate. Roman numerals III–VI."
+ ],
+ "/signs/825.webp": [
+  "Balta lentelė. Romėniškas skaičius VI.",
+  "White plate. Roman numeral VI."
+ ],
+ "/signs/826.webp": [
+  "Balta lentelė. Užrašas 17–20 h.",
+  "White plate. Hours 17–20 h."
+ ],
+ "/signs/827.webp": [
+  "Balta lentelė. Raudona žvaigždutė ir 17–20 h.",
+  "White plate. Red asterisk and 17–20 h."
+ ],
+ "/signs/828.webp": [
+  "Balta lentelė. Sukryžiuoti plaktukai ir 9–11 h.",
+  "White plate. Crossed hammers and 9–11 h."
+ ],
+ "/signs/829.webp": [
+  "Balta lentelė. Romėniški skaitmenys III–VI ir 6–13 h.",
+  "White plate. Roman numerals III–VI and 6–13 h."
+ ],
+ "/signs/830.webp": [
+  "Balta lentelė. Automobilis iš priekio. Abu ratai šalia aukštesnio krašto.",
+  "White plate. Car seen head-on, both wheels beside the raised edge."
+ ],
+ "/signs/831.webp": [
+  "Balta lentelė. Automobilis iš priekio. Viena pusė ant aukštesnio krašto.",
+  "White plate. Car seen head-on with one side on the raised edge."
+ ],
+ "/signs/832.webp": [
+  "Balta lentelė. Automobilis iš priekio. Abu ratai ant aukštesnio krašto.",
+  "White plate. Car seen head-on, both wheels on the raised edge."
+ ],
+ "/signs/833.webp": [
+  "Balta lentelė. Automobilis iš šono, priekis į kairę, visi ratai prieš pakilimą dešinėje.",
+  "White plate. Side view of a car facing left, all wheels on the lower level beside the raised edge on the right."
+ ],
+ "/signs/834.webp": [
+  "Balta lentelė. Priekis į kairę, galiniai ratai ant pakilimo dešinėje.",
+  "White plate. Car facing left, rear wheels on the raised edge on the right."
+ ],
+ "/signs/835.webp": [
+  "Balta lentelė. Priekis į kairę, visi ratai ant pakilimo.",
+  "White plate. Car facing left, all wheels on the raised area."
+ ],
+ "/signs/836.webp": [
+  "Balta lentelė. Priekis į dešinę, visi ratai prieš pakilimą dešinėje.",
+  "White plate. Car facing right, all wheels on the lower level before the raised edge."
+ ],
+ "/signs/837.webp": [
+  "Balta lentelė. Priekis į dešinę, priekiniai ratai ant pakilimo.",
+  "White plate. Car facing right, front wheels on the raised area."
+ ],
+ "/signs/838.webp": [
+  "Balta lentelė. Priekis į dešinę, visi ratai ant pakilimo.",
+  "White plate. Car facing right, all wheels on the raised area."
+ ],
+ "/signs/839.webp": [
+  "Balta lentelė. Dūmai iš automobilio perbraukti raudonai.",
+  "White plate. Exhaust from a car crossed out in red."
+ ],
+ "/signs/840.webp": [
+  "Balta lentelė. Monetų simboliai su skaičiais 10, 20 ir 50.",
+  "White plate. Coins marked 10, 20 and 50."
+ ],
+ "/signs/840-2.webp": [
+  "Balta lentelė. Romėniški skaitmenys I–VI prie monetų su 10, 20 ir 50.",
+  "White plate. Roman numerals I–VI next to coins marked 10, 20 and 50."
+ ],
+ "/signs/841.webp": [
+  "Balta lentelė. Automobilis pasviręs į žemesnį nelygų pakraštį.",
+  "White plate. Car tilting towards a low uneven edge."
+ ],
+ "/signs/842.webp": [
+  "Balta lentelė. Sankryžos schema. Stora linija iš apačios suka dešinėn.",
+  "White plate. Junction diagram. Thick line curves right from the bottom."
+ ],
+ "/signs/843.webp": [
+  "Balta lentelė. Sankryžos schema. Stora linija iš kairės suka aukštyn.",
+  "White plate. Junction diagram. Thick line from the left curves up."
+ ],
+ "/signs/844.webp": [
+  "Balta lentelė. Akiniai tamsiais stiklais.",
+  "White plate. Glasses with dark lenses."
+ ],
+ "/signs/845.webp": [
+  "Balta lentelė. Debesis su lietaus lašais.",
+  "White plate. Cloud with falling rain."
+ ],
+ "/signs/846.webp": [
+  "Balta lentelė. Žmogus vežimėlyje.",
+  "White plate. A wheelchair user."
+ ],
+ "/signs/847.webp": [
+  "Balta lentelė. Užrašas „Išskyrus“ ir žmogus vežimėlyje.",
+  "White plate. The word Išskyrus and a wheelchair user."
+ ],
+ "/signs/848.webp": [
+  "Balta lentelė. Snaigė.",
+  "White plate. Snowflake."
+ ],
+ "/signs/849.webp": [
+  "Balta lentelė. Tuščias baliono kontūras.",
+  "White plate. Outline of an unshaded gas cylinder."
+ ],
+ "/signs/849-2.webp": [
+  "Balta lentelė. Tuščias baliono kontūras ir raidės CNG.",
+  "White plate. Unshaded cylinder and the letters CNG."
+ ],
+ "/signs/850.webp": [
+  "Balta lentelė. Pusė baliono užtamsinta.",
+  "White plate. Half-shaded gas cylinder."
+ ],
+ "/signs/850-2.webp": [
+  "Balta lentelė. Pusė baliono užtamsinta, šalia raidės LPG.",
+  "White plate. Half-shaded cylinder and the letters LPG."
+ ],
+ "/signs/851.webp": [
+  "Balta lentelė. Užrašai A98, A95, A92 ir DK.",
+  "White plate. Markings A98, A95, A92 and DK."
+ ],
+ "/signs/851-2.webp": [
+  "Balta lentelė. Kištukas ir užrašai H₂, CNG, LNG bei LPG.",
+  "White plate. Electric plug and H₂, CNG, LNG and LPG."
+ ],
+ "/signs/852.webp": [
+  "Balta lentelė. Mopedo siluetas.",
+  "White plate. Moped silhouette."
+ ],
+ "/signs/853.webp": [
+  "Balta lentelė. Užrašas „Išskyrus“ ir dviratis.",
+  "White plate. The word Išskyrus and a bicycle."
+ ],
+ "/signs/854.webp": [
+  "Balta lentelė. Automobilis su kištuku.",
+  "White plate. Car with an electric plug."
+ ],
+ "/signs/855.webp": [
+  "Balta lentelė. Užrašas „Išskyrus“ ir automobilis su kištuku.",
+  "White plate. The word Išskyrus and a car with an electric plug."
+ ],
+ "/signs/856.webp": [
+  "Balta lentelė. Dviratis virš dviejų rodyklių, viena į kairę, kita į dešinę.",
+  "White plate. Bicycle above two arrows pointing in opposite horizontal directions."
+ ],
+ "/signs/857.webp": [
+  "Balta lentelė. Prikabinamas namelis su langu.",
+  "White plate. Caravan with a window."
+ ],
+ "/signs-2027/858-1.png": [
+  "Balta lentelė. Sunkvežimis su nuleista rampa ir žmogus su krovinių vežimėliu.",
+  "White plate. Lorry with a lowered ramp and a person with a hand truck."
+ ],
+ "/signs-2027/559-1.png": [
+  "Mėlynas stačiakampis. Dviračių gatvė. Dviratininkas, automobilis ir 30 raudoname apskritime.",
+  "Blue rectangle. Dviračių gatvė. Cyclist, car and 30 in a red circle."
+ ],
+ "/signs-2027/560-1.png": [
+  "Mėlynas stačiakampis. Dviratininko ir automobilio ženklas su skaičiumi 30 perbrauktas raudonai.",
+  "Blue rectangle. Cyclist and car symbol with 30 crossed out in red."
+ ],
+ "/signs-2027/623-5.png": [
+  "Palanga 10, Šventoji 24, dviratis, 10 tarp žvaigždžių ir rodyklė dešinėn.",
+  "Palanga 10, Šventoji 24, bicycle, 10 among stars and a right arrow."
+ ]
+}
