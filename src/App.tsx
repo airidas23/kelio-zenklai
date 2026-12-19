@@ -58,6 +58,24 @@ export default function App({editions,prepareOffline}:{editions:Edition[],prepar
    document.documentElement.dataset.theme=tint
    document.querySelector('meta[name=theme-color]')?.setAttribute('content',tint==='dark'?'#0E1014':'#F4F5F8')
  },[lang,tint])
+ // Native focus scrolling needs the rendered height, including wrapped labels and safe-area insets.
+ useLayoutEffect(()=>{
+   if(c.loading)return
+   const bar=document.querySelector<HTMLElement>('.catalog-tools,.progress>.largeTitle,.shell>article>.topbar')
+   if(!bar)return
+   const root=document.documentElement
+   const title=bar.querySelector<HTMLElement>('.largeTitle')
+   const measure=()=>{
+     // At large text sizes, only the catalogue title remains pinned.
+     const height=bar.offsetHeight||title?.offsetHeight||0
+     root.style.setProperty('--toolbar-height',height+'px')
+   }
+   measure()
+   const observer=new ResizeObserver(measure)
+   observer.observe(bar,{box:'border-box'})
+   if(title)observer.observe(title,{box:'border-box'})
+   return ()=>{observer.disconnect();root.style.removeProperty('--toolbar-height')}
+ },[hash,c.loading,session?.completed])
  useLayoutEffect(()=>{
    window.scrollTo(0,route==='catalog'?catalogTop.current:0)
  },[hash,c.loading])
