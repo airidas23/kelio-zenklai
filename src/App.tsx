@@ -3,16 +3,17 @@ import {CloudOff, Info, Play, QrCode, Repeat2, X} from 'lucide-react'
 import {Install} from './Install.tsx'
 import type {OfflineState} from './main.tsx'
 import {covers,selectEdition,dayOf,newSession,type Request,summarize} from './learning.ts'
-import {I18n,Nav,Line,Sheet,ChoiceGroup} from './base.tsx'
-import {groups,lookup,type Edition,type Tint,type View} from './models.ts'
+import {I18n,Nav,Line,Sheet,ChoiceGroup,ThemePicker} from './base.tsx'
+import {groups,lookup,type Edition,type View} from './models.ts'
 import {Catalog,Comparison,SignDetail,type Browse} from './catalog.tsx'
 import {Quiz} from './quiz.tsx'
 import {Progress} from './progress.tsx'
+import {Practice} from './practice.tsx'
 import {useController} from './controller.ts'
 
-const validHash=(h:string)=>/^#(catalog|progress|quiz|sign\/[0-9]{3}|compare\/[0-9]{3}\/[0-9]{3})$/.test(h)
+const validHash=(h:string)=>/^#(catalog|practice|progress|quiz|sign\/[0-9]{3}|compare\/[0-9]{3}\/[0-9]{3})$/.test(h)
 const currentRoute=()=>validHash(location.hash)?location.hash:'#catalog'
-type Panel='menu'|'changes'|'info'|'install'|'start'|'expiry'|'choices'|null
+type Panel='menu'|'changes'|'info'|'install'|'expiry'|'choices'|null
 
 export default function App({editions,prepareOffline}:{editions:Edition[],prepareOffline:()=>Promise<OfflineState>}){
  const c=useController()
@@ -35,7 +36,6 @@ export default function App({editions,prepareOffline}:{editions:Edition[],prepar
  const {t}=view
  const menuSummary=useMemo(()=>panel==='choices'?summarize(study,edition,day):null,[panel,study,edition,day])
  const catalogTop=useRef(0)
- const previous=useRef<string[]>([])
  const session=study.session
  const running=session&&!session.completed&&session.version===edition.version
  const toggleLang=()=>void c.setPrefs({lang:lang==='lt'?'en':'lt'})
@@ -44,48 +44,83 @@ export default function App({editions,prepareOffline}:{editions:Edition[],prepar
    const track=()=>setDark(media.matches)
    media.addEventListener('change',track)
    const change=()=>{setHash(currentRoute());setPanel(null)}
+   const restoration=history.scrollRestoration
+   history.scrollRestoration='manual'
+   window.addEventListener('popstate',change)
    window.addEventListener('hashchange',change)
    const refreshDay=()=>setNow(Date.now())
    const timer=setInterval(refreshDay,30000)
    document.addEventListener('visibilitychange',refreshDay)
    let alive=true
    void prepareOffline().then(value=>{if(alive)setCache(value)})
-   return ()=>{media.removeEventListener('change',track);window.removeEventListener('hashchange',change);clearInterval(timer);document.removeEventListener('visibilitychange',refreshDay);alive=false}
+   return ()=>{
+     media.removeEventListener('change',track)
+     window.removeEventListener('popstate',change)
+     window.removeEventListener('hashchange',change)
+     history.scrollRestoration=restoration
+     clearInterval(timer)
+     document.removeEventListener('visibilitychange',refreshDay)
+     alive=false
+   }
  },[])
  useLayoutEffect(()=>{
    document.documentElement.lang=lang
    document.title=t('Kelio ženklai','Road signs')+' · Truck Drivers'
+ },[lang])
+ useLayoutEffect(()=>{
    document.documentElement.dataset.theme=tint
-   document.querySelector('meta[name=theme-color]')?.setAttribute('content',tint==='dark'?'#0E1014':'#F4F5F8')
- },[lang,tint])
+   document.querySelector('meta[name=theme-color]')?.setAttribute('content',tint==='dark'?'#000000':'#ffffff')
+ },[tint])
  // Native focus scrolling needs the rendered height, including wrapped labels and safe-area insets.
  useLayoutEffect(()=>{
    if(c.loading)return
-   const bar=document.querySelector<HTMLElement>('.catalog-tools,.progress>.largeTitle,.shell>article>.topbar')
+   const bar=document.querySelector<HTMLElement>('.catalog-tools,.shell>article>.largeTitle,.shell>article>.topbar')
    if(!bar)return
    const root=document.documentElement
    const title=bar.querySelector<HTMLElement>('.largeTitle')
+   const dock=document.querySelector<HTMLElement>('.dock nav')
    const measure=()=>{
-     // At large text sizes, only the catalogue title remains pinned.
      const height=bar.offsetHeight||title?.offsetHeight||0
-     root.style.setProperty('--toolbar-height',height+'px')
+     const bottom=dock?window.innerHeight-dock.getBoundingClientRect().top:0
+     // Keep enough room to read a complete row between the two bars.
+     const scroll=height+bottom>window.innerHeight*.65
+     bar.toggleAttribute('data-scroll',scroll)
+     root.style.setProperty('--toolbar-height',(scroll?0:height)+'px')
+     root.style.setProperty('--dock-height',bottom+'px')
    }
    measure()
    const observer=new ResizeObserver(measure)
    observer.observe(bar,{box:'border-box'})
    if(title)observer.observe(title,{box:'border-box'})
-   return ()=>{observer.disconnect();root.style.removeProperty('--toolbar-height')}
+   if(dock)observer.observe(dock,{box:'border-box'})
+   window.addEventListener('resize',measure)
+   return ()=>{
+     observer.disconnect()
+     window.removeEventListener('resize',measure)
+     root.style.removeProperty('--toolbar-height')
+     root.style.removeProperty('--dock-height')
+   }
  },[hash,c.loading,session?.completed])
  useLayoutEffect(()=>{
+   if(c.loading)return
    window.scrollTo(0,route==='catalog'?catalogTop.current:0)
+   if(route!=='quiz')document.querySelector<HTMLElement>('main h1')?.focus({preventScroll:true})
  },[hash,c.loading])
- const go=(dest:string,remember=true)=>{
+ const go=(dest:string)=>{
    if(route==='catalog')catalogTop.current=window.scrollY
-   if(dest===hash){setPanel(null);return}
-   if(remember)previous.current.push(hash)
-   setPanel(null);location.hash=dest;setHash(dest)
+   setPanel(null)
+   if(dest===hash)return
+   history.pushState({fromPage:hash},'',dest)
+   setHash(dest)
  }
- const back=()=>go(previous.current.pop()??'#catalog',false)
+ // Only traverse entries created inside this app. A direct link has no parent.
+ const leave=(fallback:string)=>{
+   if(history.state?.fromPage){history.back();return}
+   const dest=validHash(fallback)&&fallback!==hash?fallback:'#catalog'
+   history.replaceState(null,'',dest)
+   setHash(dest)
+ }
+ const back=()=>leave('#catalog')
  const resume=()=>{if(!enabled)setPanel('expiry');else go('#quiz')}
  const begin=async(r:Request)=>{
    const next=newSession(edition,study,day,r,route==='quiz'?'#progress':hash)
@@ -96,6 +131,7 @@ export default function App({editions,prepareOffline}:{editions:Edition[],prepar
  }
  const start=(r:Request)=>{
    if(!enabled){setPanel('expiry');return}
+   if(!running&&route!=='practice'&&(r.kind==='today'||r.kind==='weekly')){go('#practice');return}
    if(running){
      if(r.kind==='today'){resume();return}
      setPending(r);setPanel('changes');return
@@ -112,7 +148,8 @@ export default function App({editions,prepareOffline}:{editions:Edition[],prepar
  const detail=signs.get(Number(x)),other=signs.get(Number(y))
  const props={study,start,save,open,compare,menu,back}
  const isSession=route==='quiz'&&session&&session.version===edition.version&&enabled
- const asCatalog=!isSession&&route!=='progress'&&!(route==='sign'&&detail)&&!(route==='compare'&&detail&&other)
+ const asCatalog=!isSession&&route!=='practice'&&route!=='progress'&&!(route==='sign'&&detail)&&!(route==='compare'&&detail&&other)
+ const tab=asCatalog?'catalog':route==='progress'||route==='practice'?route:null
  const error:Record<string,string>={
    write:t('Nepavyko išsaugoti. Patikrink laisvą vietą ir bandyk dar kartą.','Could not save. Check free space and retry.'),
    empty:t('Šiuo metu šių užduočių nėra.','No tasks of this kind are available yet.'),
@@ -120,22 +157,24 @@ export default function App({editions,prepareOffline}:{editions:Edition[],prepar
  }
  if(c.loading)return <main className="loading">{t('Atveriamas katalogas…','Opening catalogue…')}</main>
  return <I18n.Provider value={view}>
- <main className={'shell '+(asCatalog?'browse':'')+((asCatalog||route==='progress')?' hasnav':'')}>
+ <main className={'shell '+(asCatalog?'browse':'')+(tab?' hasnav':'')}>
  {route==='quiz'&&session&&session.version!==edition.version&&<div className="notice">{t('KET redakcija atnaujinta. Ankstesnė sesija lieka istorijoje. Pradėk naują treniruotę.','The KET edition has changed. Past answers are in History. Start a new session.')}</div>}
  {!enabled&&<div className="notice">{t('Ši KET redakcija nebegalioja. Treniruotės sustabdytos.','This edition is outside its validity period. Practice paused.')}</div>}
  {!c.online&&<div className="notice"><CloudOff size={17}/>{t('Be ryšio · Atsakymai lieka įrenginyje','Offline · Answers stay on this device')}</div>}
- {isSession?<Quiz {...props} update={update} leave={()=>go(validHash(session.returnHash)?session.returnHash:'#catalog',false)} progress={progress} language={toggleLang}/>:
+ {isSession?<Quiz {...props} update={update} leave={()=>leave(session.returnHash)} progress={progress} language={toggleLang}/>:
  route==='compare'&&detail&&other&&other.status==='active'&&detail.status==='active'?<Comparison {...props} a={detail} b={other} key={hash}/>:
  route==='sign'&&detail?<SignDetail {...props} row={detail} key={detail.id}/>:
  route==='progress'?<Progress study={study} start={start} open={open} menu={menu} install={install}/>:
- <Catalog {...props} install={install} options={browse} change={setBrowse} grid={settings.layout==='grid'} toggle={()=>c.setPrefs({layout:settings.layout==='list'?'grid':'list'})}/>}
- {(asCatalog||route==='progress')&&<Nav active={route==='progress'?'progress':'catalog'} go={dest=>{if(dest==='quiz')start({kind:'today'});else if(hash==='#'+dest)window.scrollTo(0,0);else go('#'+dest)}}/>}
+ route==='practice'?<Practice study={study} start={start} menu={menu} install={install} options={()=>setPanel('choices')}
+   hideNote={settings.hideStorageNote} dismissNote={()=>c.setPrefs({hideStorageNote:true})}/>:
+ <Catalog {...props} language={toggleLang} install={install} options={browse} change={setBrowse} grid={settings.layout==='grid'} toggle={()=>c.setPrefs({layout:settings.layout==='list'?'grid':'list'})}/>}
+ {tab&&<Nav active={tab} go={dest=>{if(tab===dest)window.scrollTo(0,0);else go('#'+dest)}}/>}
  </main>
- {panel==='menu'&&<Sheet title={t('Meniu','Menu')} onClose={dismiss}>
+ {panel==='menu'&&<Sheet title={t('Meniu','Menu')} appIcon onClose={dismiss}>
  <ChoiceGroup label={t('Kalba','Language')} value={lang} options={[[ 'lt','Lietuvių'],['en','English']]} onChoose={v=>c.setPrefs({lang:v as 'lt'|'en'})}/>
- <ChoiceGroup label={t('Išvaizda','Appearance')} value={settings.tint} options={[[ 'system',t('Sistema','System')],['light',t('Šviesi','Light')],['dark',t('Tamsi','Dark')]]} onChoose={v=>c.setPrefs({tint:v as Tint})}/>
+ <ThemePicker value={settings.tint} onChoose={tint=>c.setPrefs({tint})}/>
  <div className="grouped menu-list">
- <Line icon={<Play/>} title={running?t('Tęsti treniruotę','Resume practice'):t('Šiandienos treniruotė','Today’s practice')} onClick={()=>start({kind:'today'})}/>
+ <Line icon={<Play/>} title={running?t('Tęsti treniruotę','Resume practice'):t('Šiandienos treniruotė','Today’s practice')} onClick={()=>running?resume():go('#practice')}/>
  <Line icon={<Repeat2/>} title={t('Kitos treniruotės','Practice options')} onClick={()=>setPanel('choices')}/>
  <Line icon={<QrCode/>} title={t('Įdiegimas ir QR kodas','Install and QR code')} onClick={()=>setPanel('install')}/>
  <Line icon={<Info/>} title={t('Šaltiniai ir mokymasis','Sources and method')} sub={t('Bandomoji versija','Preview')} onClick={()=>setPanel('info')}/>

@@ -1,7 +1,6 @@
 .header-buttons{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.header-buttons .lang{background:var(--selected);border-radius:50%;min-height:48px}
 .largeTitle h1{min-width:0;overflow-wrap:anywhere}
-.catalog-tools .review-note{font-size:.83rem;color:var(--secondary);margin:.42rem 4px 0;letter-spacing:-.006em}
-.catalog-tools .review-note+.search{margin-top:13px}
 .install-body{display:flex;flex-direction:column;gap:8px;padding-bottom:4px}
 .iphone-steps h3{margin:8px 0 12px;font-size:1.04rem;letter-spacing:-.012em}
 .iphone-steps ol{padding:0 16px;list-style:none}

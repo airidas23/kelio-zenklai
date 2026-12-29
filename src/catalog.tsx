@@ -1,8 +1,8 @@
 import {useEffect,useMemo,useState} from 'react'
-import {ArrowLeftRight,ArrowUpDown,Bookmark, BookmarkCheck, Check, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Grid2X2, List, ListFilter, Search, X, Archive, SearchX, BookOpen, QrCode} from 'lucide-react'
+import {ArrowLeftRight,ArrowUpDown,Bookmark, BookmarkCheck, Check, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Grid2X2, List, ListFilter, Search, X, Archive, SearchX, QrCode} from 'lucide-react'
 import {groups, lookup, type Sign,type Study} from './models.ts'
 import type {Request} from './learning.ts'
-import {Art,Bar,Line,MenuButton,Round,Sheet,Title,useView} from './base.tsx'
+import {AppIcon,Art,Bar,Line,MenuButton,Round,Sheet,Title,useView} from './base.tsx'
 
 export type SignActions={
  study:Study
@@ -16,6 +16,7 @@ export type SignActions={
 export type Browse={query:string, group:number, chosen:number|null}
 type CatalogProps=SignActions&{
  install:()=>void
+ language:()=>void
  options:Browse
  change:(v:Browse)=>void
  grid:boolean
@@ -46,7 +47,10 @@ export function Catalog(p:CatalogProps){
  return <div className="catalog">
  <div className="catalog-main">
  <div className="catalog-tools">
- <Title menu={p.menu} extra={<Round label={t('Įdiegimas ir QR kodas','Install and QR code')} onClick={p.install}><QrCode size={22}/></Round>}>{t('Kelio ženklai','Road signs')}</Title>
+ <Title menu={p.menu} extra={<>
+ <button className="lang" aria-label={t('EN · English','LT · Lietuvių')} onClick={p.language}>{t('EN','LT')}</button>
+ <Round label={t('Įdiegimas ir QR kodas','Install and QR code')} onClick={p.install}><QrCode size={22}/></Round>
+ </>}>{t('Kelio ženklai','Road signs')}</Title>
  <p className="review-note">{t('Bandomoji versija · mokykis tik sustojęs','Preview · practise only while parked')}</p>
  <div className="search">
  <Search size={21}/><input aria-label={t('Numeris arba pavadinimas','Number or name')} autoComplete="off" type="search" value={query} onChange={ev=>{p.change({...p.options,query:ev.target.value,chosen:null});window.scrollTo(0,0)}} placeholder={t('Numeris arba pavadinimas','Number or name')}/>
@@ -54,7 +58,8 @@ export function Catalog(p:CatalogProps){
  </div>
  <div className="group-line">
  <button className="group-name" type="button" onClick={()=>setFilters(true)} aria-label={t('Grupė','Group')+' '+title}>
- <span>{title}</span> <small aria-live="polite">{found.length}</small></button>
+ <span>{title}</span> <small>{found.length}</small></button>
+ <span className="sr-only" role="status">{t('Rasta','Results')} · {found.length}</span>
  <button type="button" className="icon" aria-label={t('Filtruoti','Filter')} title={t('Filtruoti','Filter')} onClick={()=>setFilters(true)}><ListFilter size={22} strokeWidth={2}/></button>
  <button type="button" className="icon" aria-label={showGrid?t('Sąrašas','List'):t('Tinklelis','Grid')} title={showGrid?t('Sąrašas','List'):t('Tinklelis','Grid')} onClick={p.toggle}>{showGrid?<List size={22}/>:<Grid2X2 size={20}/>}</button>
  </div>
@@ -77,7 +82,7 @@ export function Catalog(p:CatalogProps){
  {filters&&<Sheet title={t('Ženklų grupės','Sign groups')} onClose={()=>setFilters(false)}>
  <div className="grouped filter-list">{[0,-1,1,2,3,4,5,6,7,8,-2].map(n=>{
  const set=lookup(edition.rows,'',n,p.study.saved)
- return <Line key={n} title={groupName(n)} icon={n===-1?<Bookmark/>:n===-2?<Archive/>:n===0?<BookOpen/>:<Art row={set[0]} hidden/>}
+ return <Line key={n} title={groupName(n)} icon={n===-1?<Bookmark/>:n===-2?<Archive/>:n===0?<AppIcon/>:<Art row={set[0]} hidden/>}
  onClick={()=>setGroup(n)} aside={<>{group===n&&<Check size={19}/>}<span>{set.length}</span></>}/>
  })}</div>
  {found.length>0&&group!==-2&&<button className="primary" onClick={()=>{setFilters(false);p.start({kind:'all',ids:found.map(s=>s.id)})}}>{t('Mokytis iš atrinktų ženklų','Practise filtered signs')}</button>}
@@ -104,7 +109,7 @@ export function SignDetail(p:SignActions&{row:Sign;embedded?:boolean}){
  {s.images.length>1&&<button className="icon" onClick={()=>setAt((at+1)%s.images.length)} aria-label={t('Kitas variantas','Next variant')}><ChevronRight/></button>}
  </div>
  {s.images.length>1&&<div className="image-count" aria-live="polite">{t('Variantas','Variant')} {at+1} {t('iš','of')} {s.images.length}</div>}
- <h1 className="detailHeading">{s[lang]}</h1>
+ <h1 tabIndex={-1} className="detailHeading">{s[lang]}</h1>
  <p className="meaning">{lang==='lt'?s.descriptionLt:s.descriptionEn}</p>
  {context&&<p className="hint context">{context}</p>}
  {active&&<div className="actions">
@@ -132,7 +137,7 @@ export function Comparison(p:SignActions&{a:Sign;b:Sign}){
  const other=lookup(edition.rows,query,0,[]).filter(s=>s.id!==a.id)
  return <article className="comparison">
  <Bar back={p.back} right={<MenuButton action={p.menu}/>}>{t('Palyginimas','Comparison')}</Bar>
- <h1>{title}</h1>
+ <h1 tabIndex={-1}>{title}</h1>
  <p className="hint">{dim?t('Atkreipk dėmesį į rodyklių kryptį.','Look at the direction of the arrows.'):mass?t('Kurią masę lyginsi su riba?','Which mass do you compare with the limit?'):t('Palygink simbolius ir paaiškinimus.','Compare the symbols and explanations.')}</p>
  <div className="pair-card">{[a,b].map(s=><button type="button" onClick={()=>p.open(s.id)} key={s.id}><Art row={s} hidden/><strong>{s[lang]}</strong><small>{t('Nr.','No.')} {s.id}</small></button>)}</div>
  <h2>{t('Kaip atskirti','How to tell them apart')}</h2>

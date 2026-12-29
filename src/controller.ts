@@ -4,7 +4,7 @@ import type {Study,Lang,Tint} from './models.ts'
 import {emptyStudy} from './learning.ts'
 import type {Change} from './quiz.tsx'
 
-type Settings={lang:Lang,tint:Tint,layout:'list'|'grid'}
+type Settings={lang:Lang,tint:Tint,layout:'list'|'grid',hideStorageNote?:boolean}
 type LocalState={study:Study,settings:Settings}
 interface Database extends DBSchema { progress:{key:string,value:LocalState} }
 

@@ -120,7 +120,7 @@ export function practice(e:Edition,id:number,history:Attempt[],phase:Phase='prac
 }
 export type Request={kind:'today'|'mistakes'|'all'|'labels'|'weekly';ids?:number[]}|
  {kind:'single'|'name';id:number}
-export function newSession(e:Edition,state:Study,today:string,request:Request,returnHash='#catalog',now=Date.now()):Session|null{
+export function planSession(e:Edition,state:Study,today:string,request:Request){
  const s=summarize(state,e,today)
  let mode:Mode='training'
  let jobs:Job[]=[]
@@ -173,9 +173,13 @@ export function newSession(e:Edition,state:Study,today:string,request:Request,re
    if(!only&&!reviews&&mode==='training')for(const id of active.sort((a,b)=>last(a)-last(b)))plan(id)
    jobs=jobs.slice(0,reviews?4:8)
  }
- return jobs.length?{id:studyId(),mode,started:now,version:e.version,index:0,jobs,reveal:false,completed:false,returnHash}:null
+ return jobs.length?{mode,jobs}:null
 }
-export function isAssessment(session:Session){return session.mode==='baseline'||session.mode==='week'}
+export function newSession(e:Edition,state:Study,today:string,request:Request,returnHash='#catalog',now=Date.now()):Session|null{
+ const plan=planSession(e,state,today,request)
+ return plan?{...plan,id:studyId(),started:now,version:e.version,index:0,reveal:false,completed:false,returnHash}:null
+}
+export function isAssessment(session:Pick<Session,'mode'>){return session.mode==='baseline'||session.mode==='week'}
 export function reply(e:Edition,study:Study,lang:Lang,choice:number,ms:number,at=Date.now()):Study{
  const session=study.session
  if(!session||session.completed||session.version!==e.version||!session.reveal)throw Error('No open question')

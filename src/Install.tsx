@@ -8,11 +8,18 @@ import type {OfflineState} from './main.tsx'
 const home=new URL('./',window.location.href).href
 const host=new URL(home)
 
+export const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||
+  (navigator as Navigator & {standalone?:boolean}).standalone
+
+export function StorageNote(){
+  const {t}=useView()
+  return <p className="hint">{t('„Safari“ ir į pradžios ekraną įtraukta programėlė gali saugoti pažangą atskirai. Išvalius svetainės duomenis, pažanga dings.','Safari and the Home Screen app may save progress separately. Clearing site data removes your progress.')}</p>
+}
+
 export function Install({cache,dismiss}:{cache:OfflineState,dismiss:()=>void}){
   const {t}=useView()
   const [copied,setCopied]=useState<'no'|'ok'|'manual'>('no')
-  const standalone=matchMedia('(display-mode: standalone)').matches||
-    (navigator as Navigator & {standalone?:boolean}).standalone
+  const standalone=isStandalone()
   // Browsers treat a development loopback HTTP address as a secure context.
   const loopback=host.protocol==='http:'&&window.isSecureContext
   const lan=host.protocol==='http:'&&!loopback
@@ -51,16 +58,16 @@ export function Install({cache,dismiss}:{cache:OfflineState,dismiss:()=>void}){
       <li><ArrowUpFromLine/><span>{t('Jei rodoma, įjunk „Atidaryti kaip internetinę programą“. Spausk „Įtraukti“.','Turn on Open as Web App if shown, then tap Add.')}</span></li>
     </ol>
   </section>
-  return <Sheet title={t('Įdiegimas ir QR kodas','Install and QR code')} onClose={dismiss}>
+  return <Sheet title={t('Įdiegimas ir QR kodas','Install and QR code')} appIcon onClose={dismiss}>
     <div className="install-body">
       <div className="install-guide">
+        <StorageNote/>
         {instructions}
         <p className="offline-line hint" role="status" data-cache={cache}>
           {cache==='ready'?<CircleCheck size={18}/>:cache==='failed'?<CloudOff size={18}/>:null}
           <span>{status[cache]}</span>
         </p>
         {cache==='failed'&&<button className="textbtn" onClick={()=>location.reload()}>{t('Įkelti iš naujo','Reload')}</button>}
-        <p className="hint">{t('Pažanga saugoma čia. „Safari“ ir įdiegta programėlė gali turėti atskirą pažangą. Išvalius svetainės duomenis, pažanga dings.','Progress stays on this device. Safari and the installed app can have separate progress. Clearing site data removes it.')}</p>
       </div>
       {qr}
     </div>

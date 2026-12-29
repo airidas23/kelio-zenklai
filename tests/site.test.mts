@@ -23,7 +23,7 @@ test('Page assets and install links stay in the subdirectory',()=>{
   assert.equal(new URL(manifest.scope,scope).href,scope)
   for(const key of [...urls,...manifest.icons.map(icon=>icon.src)]){
     assert(key.startsWith('./')&&new URL(key,scope).href.startsWith(scope))
-    assert(Object.hasOwn(assets,key.slice(2)))
+    assert(Object.hasOwn(assets,key.slice(2).split('?')[0]))
   }
 })
 
@@ -35,7 +35,21 @@ test('All files are expected, pinned and regular files',()=>{
   })
   assert.deepEqual(listed.sort(),['.nojekyll','sw.js',...Object.keys(assets)].sort())
   for(const [key,digest] of Object.entries(assets))assert.equal(hash(read(key)),digest,key)
-  assert.equal(Object.keys(assets).length,11)
+  assert.equal(Object.keys(assets).length,12)
+})
+
+test('Installed apps and browser tabs reference the new logo at the declared sizes',()=>{
+  const html=read('index.html').toString()
+  assert.match(html,/rel="apple-touch-icon" href="\.\/apple-touch-icon\.png\?v=2" sizes="180x180"/)
+  assert.match(html,/rel="icon" href="\.\/icon-192\.png\?v=2"/)
+  const {icons}=JSON.parse(read('manifest.webmanifest').toString())
+  for(const {src,sizes} of [...icons,{src:'./apple-touch-icon.png?v=2',sizes:'180x180'}]){
+    assert.equal(new URL(src,scope).search,'?v=2')
+    const png=read(src)
+    assert.equal(png.subarray(0,8).toString('hex'),'89504e470d0a1a0a')
+    assert.equal(png.readUInt32BE(16)+'x'+png.readUInt32BE(20),sizes)
+    assert.deepEqual(png,readFileSync(new URL('../public/'+src,import.meta.url)))
+  }
 })
 
 function workerTest(corrupt=false){
@@ -83,6 +97,8 @@ test('Worker caches only its release and never intercepts other pages or mutatio
   for(const url of [scope,scope+'index.html',scope+'?source=qr']){
     assert.equal(await (await send('fetch',url)).text(),read('index.html').toString())
   }
+  const icon=await send('fetch',scope+'icon-192.png?v=2')
+  assert.deepEqual(Buffer.from(await icon.arrayBuffer()),read('icon-192.png'))
   for(const url of [origin+'/',origin+'/another/',scope+'not-a-site-file','https://other.example/kelio-zenklai/']){
     assert.equal(send('fetch',url),undefined)
   }

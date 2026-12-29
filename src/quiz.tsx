@@ -1,7 +1,7 @@
 import {useEffect,useRef,useState} from 'react'
-import {CheckCircle2,Circle,HelpCircle,XCircle} from 'lucide-react'
+import {CheckCircle2,HelpCircle,XCircle} from 'lucide-react'
 import {questionAt} from './models.ts'
-import type {Study,Attempt} from './models.ts'
+import type {Study,Attempt,Job,Question} from './models.ts'
 import {advance,correctionQueue,reply,isAssessment,covers,dayOf,type Request} from './learning.ts'
 import {useView,Art,Bar,Line} from './base.tsx'
 
@@ -33,10 +33,11 @@ function Result(p:QuizProps){
  const misses=first.filter(a=>!a.correct)
  const corrected=own.filter(a=>a.phase==='correction'&&a.correct).length
  const [inspect,setInspect]=useState(misses[0]?.id??'')
+ const heading=useRef<HTMLHeadingElement>(null)
+ useEffect(()=>{heading.current?.focus({preventScroll:true})},[])
  return <article className="results">
  <Bar back={p.leave} close>{isAssessment(session)?t('Patikros rezultatai','Assessment results'):t('Rezultatai','Results')}</Bar>
- <h1>{first.length-misses.length} {t('iš','of')} {first.length}</h1>
- <p className="lead">{t('Teisingai iš pirmo karto','Correct on the first attempt')}</p>
+ <h1 tabIndex={-1} ref={heading}>{first.length-misses.length} {t('iš','of')} {first.length} {t('teisingai iš pirmo karto','correct on the first try')}</h1>
  {first.some(a=>a.choice===-1)&&<p className="hint">{t('Atsakyta „Nežinau“','Answered “Not sure”')} · {first.filter(a=>a.choice===-1).length}</p>}
  {corrected>0&&<p>{t('Pataisyta su pagalba','Corrected with help')} · {corrected}</p>}
  <p className="hint">{session.mode==='baseline'?t('Pakartok po 1 ir 3 dienų. Po 7 dienų lauks naujos situacijos.','Review after 1 and 3 days. New situations will follow after 7 days.'):
@@ -56,6 +57,28 @@ function Result(p:QuizProps){
     <Feedback a={a}/><button className="textbtn" onClick={()=>p.open(sign.id)}>{t('Atverti ženklą','View sign')}</button></div>}</div>
  })}</div>
  </article>
+}
+
+function AnswerText({q,i}:{q:Question;i:number}){
+ const {t,pick,signs}=useView()
+ if(i===-1)return <span>{t('Nežinau','Not sure')}</span>
+ if(!q.choiceImages)return <span>{pick(q.answers[i])}</span>
+ const id=q.choiceImages[i]
+ return <><Art row={signs.get(id)!}/><span>{t('Nr. ','No. ')+id}</span></>
+}
+
+function AnswerForm({job,q,submit,label}:{job:Job;q:Question;submit:(value:number)=>void;label:string}){
+ const [selected,select]=useState<number|null>(null)
+ return <form className="answer-form" onSubmit={event=>{
+   event.preventDefault()
+   if(selected!==null)submit(selected)
+ }}>
+   {[...job.order,-1].map(i=><label key={i} className={'answer'+(selected===i?' selected':'')+(i===-1?' unsure':'')}>
+     <input type="radio" name="answer" value={i} checked={selected===i} onChange={()=>select(i)}/>
+     <AnswerText q={q} i={i}/>
+   </label>)}
+   <button className="primary" type="submit" disabled={selected===null}>{label}</button>
+ </form>
 }
 
 export function Quiz(p:QuizProps){
@@ -79,13 +102,18 @@ export function Quiz(p:QuizProps){
    return ()=>document.removeEventListener('visibilitychange',pause)
  },[session.index,session.id])
  useEffect(()=>{
-   if(session.reveal&&!current)choices.current?.focus({preventScroll:true})
+   if(session.reveal&&!current){
+     const list=choices.current
+     list?.focus({preventScroll:true})
+     list?.scrollIntoView({block:'nearest'})
+   }
  },[session.reveal,current?.id])
  useEffect(()=>{
    if(current){
      const n=feedback.current
      n?.focus({preventScroll:true})
-     if(n&&n.getBoundingClientRect().bottom>innerHeight)n.scrollIntoView({block:'end'})
+     // Keep the outcome visible even when the explanation is taller than the viewport.
+     n?.scrollIntoView({block:'start'})
    }
  },[current?.id])
  if(session.version!==edition.version||(!session.completed&&!q))return <article><Bar back={p.leave}>{t('Turinys atnaujintas','Edition changed')}</Bar><p>{t('Pradėk naują treniruotę su atnaujintu turiniu.','Begin a new session with the updated content.')}</p></article>
@@ -126,18 +154,19 @@ export function Quiz(p:QuizProps){
  <p className="hint">{test&&session.index===0&&session.jobs.length===8?t('Apie 5 min · ','About 5 min · '):''}{test?(session.mode==='baseline'?t('Pradinė patikra · Paaiškinimai pabaigoje','Initial check · Explanations at the end'):t('Savaitės patikra · Paaiškinimai pabaigoje','One-week check · Explanations at the end')):t('Treniruotė · Paaiškinimas po atsakymo','Practice · Feedback after your answer')}</p>
  <p className="footnote hint">{t('Bandomoji versija. Mokykis tik saugiai sustojęs.','Preview. Practise only while safely parked.')}</p></div>:
  <div className="choices" key={session.index} ref={choices} role="group" aria-label={t('Atsakymų variantai','Answer choices')} tabIndex={-1}>
+ {!current?<AnswerForm key={session.id} job={job} q={q} submit={choose}
+   label={test?(last?t('Baigti patikrą','Finish check'):t('Toliau','Next')):t('Tikrinti atsakymą','Check answer')}/>:<>
  {job.order.map(i=>{
-   const right=current&&i===q.correct,wrong=current&&i===current.choice&&!current.correct
-   return <button type="button" className={'answer'+(right?' right':'')+(wrong?' wrong':'')} key={i} disabled={!!current} onClick={()=>choose(i)}>
-   {right?<CheckCircle2/>:wrong?<XCircle/>:<Circle/>}
-   {q.choiceImages?<><Art row={signs.get(q.choiceImages[i])!}/><span>{t('Nr. ','No. ')+q.choiceImages[i]}</span></>:<span>{pick(q.answers[i])}</span>}</button>
+   const right=i===q.correct,wrong=i===current.choice&&!current.correct
+   return <div className={'answer'+(right?' right':'')+(wrong?' wrong':'')} key={i}>
+   {right?<CheckCircle2 aria-label={t('Teisingas atsakymas','Correct answer')}/>:wrong?<XCircle aria-label={t('Klaidingas tavo atsakymas','Your incorrect answer')}/>:null}
+   <AnswerText q={q} i={i}/></div>
  })}
- {!current?<button className="textbtn notsure" onClick={()=>choose(-1)}>{t('Nežinau','Not sure')}</button>:
  <div ref={feedback} className="after" tabIndex={-1}>
  <Feedback a={current}/>
  <button className="primary" onClick={next}>{extra?t('Pritaikyti dar kartą','Try another case')+' · '+extra:last?t('Baigti','Finish'):t('Toliau','Next')}</button>
  {extra>0&&<button className="textbtn notsure" onClick={()=>exercise(old=>advance(edition,old,true))}>{t('Baigti ir kartoti vėliau','Finish and review later')}</button>}
- </div>}
+ </div></>}
  </div>}
  </article>
 }

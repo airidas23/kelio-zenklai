@@ -43,7 +43,7 @@ const names=fs.readdirSync('docs',{recursive:true}).sort().filter(key=>{
   assert(!fs.lstatSync(dest(key)).isSymbolicLink())
   return key!=='.nojekyll'&&fs.statSync(dest(key)).isFile()
 })
-const allow=/^(index\.html|licenses\.txt|icon-(192|512)\.png|maskable-512\.png|manifest\.webmanifest|assets\/(art|edition(?:-2027)?|index|style)-[a-zA-Z0-9_-]+\.(js|css|json))$/
+const allow=/^(index\.html|licenses\.txt|apple-touch-icon\.png|icon-(192|512)\.png|maskable-512\.png|manifest\.webmanifest|assets\/(art|edition(?:-2027)?|index|style)-[a-zA-Z0-9_-]+\.(js|css|json))$/
 const files={}
 for(const name of names){
   assert(allow.test(name),'Unexpected public file '+name)

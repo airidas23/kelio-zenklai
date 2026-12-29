@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 512 512" role="img" aria-labelledby="name">
+  <title id="name">Truck Drivers · Kelio ženklai</title>
+  <defs>
+    <path id="company-mark" d="M0 0H11V4H4V11H0ZM15 0H26V11H22V4H15ZM22 15H26V26H15V22H22ZM0 15H11V26H0Z"/>
+    <g id="truck-drivers">
+      <path d="M24 5H130L118 76H6L18 10Q19 5 24 5Z"/>
+      <use xlink:href="#company-mark" transform="translate(43 15.5) scale(1.92)" fill="#fff"/>
+      <!-- The cab and the open windscreen form the D. -->
+      <path fill-rule="evenodd" d="M144 5h34q16 0 25 12l18 24q9 12 7 21q-2 14-21 14h-75ZM165 27l-5 27h33q7 0 3-6l-12-17q-3-4-10-4Z"/>
+      <path d="M4 86h224l-2 12H4a5 5 0 0 1-4-6q1-6 4-6Z"/>
+      <circle cx="34" cy="109" r="16"/><circle cx="71" cy="109" r="16"/><circle cx="190" cy="109" r="16"/>
+    </g>
+    <filter id="shade" x="-35%" y="-40%" width="170%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <radialGradient id="field" cx=".28" cy="-.12" r="1.25">
+      <stop stop-color="#1556ae"/><stop offset=".52" stop-color="#082c74"/><stop offset="1" stop-color="#021537"/>
+    </radialGradient>
+    <linearGradient id="rim" x2=".24" y2="1">
+      <stop stop-color="#ff7559"/><stop offset=".36" stop-color="#ff4339"/><stop offset="1" stop-color="#e41324"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#fff5e3"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#fff9ef"/>
+    </linearGradient>
+    <linearGradient id="lip" x2="0" y2="1">
+      <stop stop-color="#ffe4c5" stop-opacity=".85"/><stop offset=".6" stop-color="#ff8976" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="outer" d="M218 80Q231 57 256 57T294 80L465 374C483 406 462 439 426 439H86C50 439 29 406 47 374Z"/>
+    <path id="inner" d="M249 102Q256 90 263 102L428 389Q435 401 421 401H91Q77 401 84 389Z"/>
+  </defs>
+  <rect width="512" height="512" fill="url(#field)"/>
+  <g id="symbol">
+    <use xlink:href="#outer" transform="translate(0 21)" fill="#000522" opacity=".48" filter="url(#shade)"/>
+    <use xlink:href="#outer" transform="translate(0 7)" fill="#a90d23"/>
+    <use xlink:href="#outer" fill="url(#rim)" stroke="url(#lip)" stroke-width="3"/>
+    <use xlink:href="#inner" transform="translate(0 -3)" fill="#be1418"/>
+    <use xlink:href="#inner" fill="url(#face)"/>
+    <use xlink:href="#truck-drivers" transform="translate(150 260) scale(.9)" fill="#071f48"/>
+  </g>
+</svg>

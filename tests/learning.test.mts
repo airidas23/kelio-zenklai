@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {emptyStudy, dayOf, newSession, summarize, reply, advance, correctionQueue, addDays, selectEdition, covers} from '../src/learning.ts'
+import {emptyStudy, dayOf, newSession, planSession, isAssessment, summarize, reply, advance, correctionQueue, addDays, selectEdition, covers} from '../src/learning.ts'
 import {lookup,questionAt} from '../src/models.ts'
 const e=JSON.parse(readFileSync(new URL('../catalog/edition.json',import.meta.url),'utf8'))
 const now=Date.parse('2026-12-01T10:00:00Z')
@@ -15,6 +15,26 @@ function answer(s,ok=true,t=now){
  const q=e.questions[s.session.jobs[s.session.index].question]
  return reply(e,{...s,session:{...s.session,reveal:true}},'lt',ok?q.correct:1-q.correct,900,t)
 }
+test('Previewing practice matches the scheduled session without starting it or changing progress',()=>{
+ let s=emptyStudy('a')
+ const check=(gap,count,mode)=>{
+   const at=now+gap*86400000
+   const before=structuredClone(s)
+   const plan=planSession(e,s,dayOf(at),{kind:'today'})
+   assert.deepEqual(s,before)
+   assert.equal(plan.mode,mode)
+   assert.equal(plan.jobs.length,count)
+   assert.equal(isAssessment(plan),mode!=='training')
+   const started=begin(s,{kind:'today'},at)
+   const tasks=jobs=>jobs.map(({question,phase})=>[question,phase])
+   assert.deepEqual(tasks(plan.jobs),tasks(started.session.jobs))
+   return started
+ }
+ s=check(0,8,'baseline')
+ for(let i=0;i<8;i++)s=answer(s,true,now+i)
+ check(1,4,'training')
+ check(7,8,'week')
+})
 test('An axle application error survives recognition, reload and a repeated submit',()=>{
  let s=begin(emptyStudy('a'),{kind:'single',id:315})
  s=answer(s,false)

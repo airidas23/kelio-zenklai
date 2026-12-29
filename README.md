@@ -11,6 +11,8 @@ LT ir EN mokymosi programėlė telefonui. Tai bandomoji versija, skirta mokytis 
 
 Rekomenduojama pridėti piktogramą prieš pirmą treniruotę. Pažanga ir išsaugoti ženklai saugomi naršyklės „IndexedDB“. „Safari“, įdiegta programėlė ir naujas domenas gali turėti skirtingus įrašus. Išvalius svetainės duomenis, rezultatai dingsta.
 
+Skiltyje „Meniu ir kalba“ → „Išvaizda“ gali rinktis „Juoda“, „Sistema“ arba „Balta“. Numatytasis pasirinkimas „Sistema“ prisitaiko prie įrenginio išvaizdos. Visose temose programėlės piktograma išlieka mėlyna su raudonu kelio ženklu ir sunkvežimiu.
+
 ## Turinys ir privatumas
 
 - Katalogas turi du datomis valdomus rinkinius. 2026 m. lapkričio 12 d. redakcijoje yra 296 aktyvūs įrašai. Nuo 2027 m. sausio 1 d. parengta 300 aktyvių įrašų redakcija. Papildomi 11 įrašų rodomi tik archyve.
@@ -31,6 +33,8 @@ npm run preview
 
 „Vite“ terminale rodo vietinį peržiūros adresą. Į kitą įrenginį šis adresas neperkeliamas. Viešoji versija skirta HTTPS prieglobai.
 
+Po `npm run build` paleisk `npm run test:mobile`, kad patikrintum naršymą, atsakymų patvirtinimą, darbą be ryšio ir padidintą tekstą abiem kalbomis. Testas pats paleidžia vietinę peržiūrą. Pirmą kartą įdiek naršyklę komanda `npx playwright install chromium` arba nurodyk turimos „Chromium“ naršyklės kelią aplinkos kintamuoju `CHROMIUM_PATH`. „Safari“ ir „VoiceOver“ patikrink pačiame „iPhone“.
+
 | Katalogas | Paskirtis |
 | --- | --- |
 | `src/` | Sąsaja, vietinė pažanga ir mokymosi taisyklės |
@@ -38,6 +42,10 @@ npm run preview
 | `tools/` | Failų kontrolinės sumos, turinio patikros ir darbas be ryšio |
 | `tests/` | Mokymosi, diegimo ir talpyklos ribų testai |
 | `docs/` | Vieši sugeneruotos svetainės failai |
+
+## Programėlės piktograma
+
+Kelio ženkle pavaizduotas sunkvežimis. Ant jo puspriekabės yra baltas „Truck Drivers“ logotipas. Pakeitęs `design/icon.svg`, paleisk `npm run icons`, tada `npm run build` ir `npm test`. Komanda `npm run icons` sugeneruoja piktogramas kataloge `public/` ir temų pasirinkimui skirtą logotipą `design/company-mark.svg`.
 
 ## Svetainės priegloba
 
